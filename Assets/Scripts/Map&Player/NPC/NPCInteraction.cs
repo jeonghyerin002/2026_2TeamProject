@@ -109,7 +109,7 @@ public class NPCInteraction : MonoBehaviour
     // 플레이어가 가까이 있을 때 상호작용 입력을 확인한다
     private void Update()
     {
-        if (isInteracting || dialogManager == null || !dialogManager.CanShowMessage || !isPlayerNearby || Keyboard.current == null || (PlayerMenuUI.BlocksWorldInput || (equipmentUI != null && equipmentUI.BlocksWorldInput)))
+        if (isInteracting || SceneFadeIn.IsTransitioning || dialogManager == null || !dialogManager.CanShowMessage || !isPlayerNearby || Keyboard.current == null || (PlayerMenuUI.BlocksWorldInput || (equipmentUI != null && equipmentUI.BlocksWorldInput)))
             return;
 
         if (Keyboard.current.fKey.wasPressedThisFrame)
@@ -486,11 +486,16 @@ public class NPCInteraction : MonoBehaviour
             return false;
         }
 
+        // 전투 요청부터 초상화와 씬 전환에 걸쳐 이동 제한
+        var wasMovementEnabled = player.IsMovementEnabled;
         player.SetMovementEnabled(false);
-        if (!SceneFadeIn.LoadScene(battleSceneName))
+        var battleIntro = player.GetComponentInChildren<BattleIntroView>(true);
+
+        if (!SceneFadeIn.LoadBattleScene(battleSceneName, playerData.Character, battleData, battleIntro))
         {
+            // 전환 요청 거절 시 기존 이동 상태와 전투 세션 복구
             BattleSession.Clear();
-            player.SetMovementEnabled(true);
+            player.SetMovementEnabled(wasMovementEnabled);
             CancelInteraction();
             return false;
         }

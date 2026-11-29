@@ -29,3 +29,6 @@ MonoBehaviour:
   battleSprite: {fileID: 0}
   battleLaunch: {x: 1.367521, y: 0.501916}
   battleHit: {x: 0.58, y: 0.32}
+  battleIntroClip: {fileID: 0}
+  battlePortrait: {fileID: 0}
+  battlePortraitHeadHeight: 25

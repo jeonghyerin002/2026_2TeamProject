@@ -26,6 +26,11 @@ public class CharacterData : ScriptableObject
     [Tooltip("Battle 씬의 Enemy Position UI Image에 재생할 입장 클립")]
     [SerializeField] private AnimationClip battleIntroClip;
 
+    // 전투 전 대치 화면에 표시할 선택 초상화와 머리 영역
+    [SerializeField] private Sprite battlePortrait;
+    [Tooltip("스프라이트 상단에서 표시할 원본 픽셀 높이입니다. 0은 스프라이트 전체를 사용합니다.")]
+    [SerializeField, Min(0)] private int battlePortraitHeadHeight;
+
 
     public int CharacterId => characterid;
     public string Charactername => charactername;
@@ -45,6 +50,8 @@ public class CharacterData : ScriptableObject
     public Vector2 BattleLaunch => battleLaunch;
     public Vector2 BattleHit => battleHit;
     public AnimationClip BattleIntroClip => battleIntroClip;
+    public Sprite BattlePortrait => battlePortrait;
+    public int BattlePortraitHeadHeight => battlePortraitHeadHeight;
     public bool IsValid => aether != null && aether.itemId == aetherid &&
         (weaponid == 0 ? weapon == null : weapon != null && weapon.ItemId == weaponid);
 }

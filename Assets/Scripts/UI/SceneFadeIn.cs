@@ -22,6 +22,7 @@ public sealed class SceneFadeIn : MonoBehaviour
     private Canvas overlayCanvas;
     private Image overlayImage;
     private Coroutine fadeRoutine;
+    private BattleIntroView battleIntro;
     // 현재 Play 세션의 전환 소유자와 중복 로딩 방지 상태
     private static SceneFadeIn instance;
     private bool isTransitioning;
@@ -43,6 +44,36 @@ public sealed class SceneFadeIn : MonoBehaviour
     public static bool LoadScene(string sceneName, System.Action beforeLoad = null, System.Action afterLoad = null,
         string transitionText = null, TMP_FontAsset transitionFont = null, float textDuration = 0f)
     {
+        // 기존 씬 요청은 공통 페이드 사용
+        return TryLoadScene(sceneName, beforeLoad, afterLoad, transitionText, transitionFont, textDuration);
+    }
+
+
+    // Player 프리팹과 상대 초상화가 준비된 전투에서 대치 화면 재생
+    internal static bool LoadBattleScene(string sceneName, CharacterData player, CharacterData opponent,
+        BattleIntroView template)
+    {
+        if (player == null || opponent == null || opponent.BattlePortrait == null || template == null)
+        {
+            return LoadScene(sceneName);
+        }
+
+        if (!template.IsConfigured)
+        {
+            Debug.LogWarning("Battle Intro의 패널, 이름 및 초상화 참조를 확인하세요.", template);
+            return LoadScene(sceneName);
+        }
+
+        // 공통 암전 캔버스에서 Player 프리팹의 레이아웃 사용
+        return TryLoadScene(sceneName, null, null, null, null, 0f, template, player, opponent);
+    }
+
+
+    // 공통 로더가 출발 연출부터 씬 진입까지 전환 소유권 유지
+    private static bool TryLoadScene(string sceneName, System.Action beforeLoad, System.Action afterLoad,
+        string transitionText, TMP_FontAsset transitionFont, float textDuration, BattleIntroView template = null,
+        CharacterData player = null, CharacterData opponent = null)
+    {
         if (instance == null || !instance.isActiveAndEnabled || IsTransitioning)
         {
             return false;
@@ -59,6 +90,15 @@ public sealed class SceneFadeIn : MonoBehaviour
         {
             instance.StopCoroutine(instance.fadeRoutine);
         }
+
+        if (template != null)
+        {
+            instance.battleIntro = Instantiate(template, instance.overlayCanvas.transform, false);
+            instance.battleIntro.gameObject.SetActive(false);
+            instance.battleIntro.transform.SetSiblingIndex(instance.overlayImage.transform.GetSiblingIndex());
+            instance.battleIntro.Bind(player, opponent);
+        }
+
         instance.fadeRoutine = instance.StartCoroutine(instance.Transition(sceneName, beforeLoad, afterLoad, transitionText, transitionFont, textDuration));
         return true;
     }
@@ -125,6 +165,7 @@ public sealed class SceneFadeIn : MonoBehaviour
             StopCoroutine(fadeRoutine);
             fadeRoutine = null;
         }
+        ClearBattleIntro();
         ClearTransitionLabel();
         if (overlayCanvas != null)
         {
@@ -170,7 +211,16 @@ public sealed class SceneFadeIn : MonoBehaviour
         try
         {
             overlayCanvas.enabled = true;
+
+            if (battleIntro != null)
+            {
+                // 대치 화면을 검은 오버레이 뒤에 배치해 패널까지 함께 암전
+                overlayImage.color = Color.clear;
+                yield return battleIntro.Play(overlayImage.rectTransform);
+            }
+
             yield return FadeTo(1f);
+            ClearBattleIntro();
             if (!string.IsNullOrWhiteSpace(transitionText))
             {
                 ShowTransitionLabel(transitionText, transitionFont);
@@ -188,6 +238,7 @@ public sealed class SceneFadeIn : MonoBehaviour
         }
         finally
         {
+            ClearBattleIntro();
             ClearTransitionLabel();
             // 콜백 예외나 비활성화로 중단돼도 검은 화면과 전환 잠금을 남기지 않음
             if (overlayCanvas != null)
@@ -198,6 +249,21 @@ public sealed class SceneFadeIn : MonoBehaviour
             fadeRoutine = null;
         }
     }
+
+
+    // 암전 완료 또는 전환 중단 시 임시 초상화 UI 정리
+    private void ClearBattleIntro()
+    {
+        if (battleIntro == null)
+        {
+            return;
+        }
+
+        battleIntro.gameObject.SetActive(false);
+        Destroy(battleIntro.gameObject);
+        battleIntro = null;
+    }
+
 
     // 암전 오버레이 위에 화면 크기에 맞춘 중앙 정렬 문장을 배치
     private void ShowTransitionLabel(string text, TMP_FontAsset font)
