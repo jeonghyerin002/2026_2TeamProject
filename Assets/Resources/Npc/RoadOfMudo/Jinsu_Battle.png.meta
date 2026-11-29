@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 343724b2385d3b341bd4d044af303215
+guid: 57b1e5d08436dce449db7c6951ebfdd9
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7678502154615663937
-    second: NPC4_2_0
+      213: -2256948484998397059
+    second: Jinsu_Battle
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NPC4_2_0
+      name: Jinsu_Battle
       rect:
         serializedVersion: 2
-        x: 3
-        y: 3
-        width: 37
-        height: 54
+        x: 1
+        y: 0
+        width: 38
+        height: 60
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 14d20f4f6058f8a60800000000000000
-      internalID: 7678502154615663937
+      spriteID: d73805b8f45bda0e0800000000000000
+      internalID: -2256948484998397059
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NPC4_2_0: 7678502154615663937
+      Jinsu_Battle: -2256948484998397059
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

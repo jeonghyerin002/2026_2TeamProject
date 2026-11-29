@@ -26,6 +26,6 @@ MonoBehaviour:
   rewardexp: 4000
   weapon: {fileID: 11400000, guid: 631e9959195d00449b4f9cfe27998fff, type: 2}
   aether: {fileID: 11400000, guid: 55e43874bf28305459bedcc46af26ef2, type: 2}
-  battleSprite: {fileID: 5444564357936889437, guid: 1ddce3845f3c7b443a0df154aa1b6ebf, type: 3}
+  battleSprite: {fileID: -2256948484998397059, guid: 57b1e5d08436dce449db7c6951ebfdd9, type: 3}
   battleLaunch: {x: 0.5, y: 0.5}
   battleHit: {x: 0.5, y: 0.5}

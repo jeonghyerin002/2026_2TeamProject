@@ -1,10 +1,19 @@
 fileFormatVersion: 2
-guid: 3930e9083c7d62a42999db039197de7a
+guid: d920b5f3d668cac41b1f40b2d1282dbf
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5999901767399855764
-    second: NPC1_4_0
+      213: -4703462147466067876
+    second: Ryuga_3_0
+  - first:
+      213: 4336506495234821493
+    second: Ryuga_3_1
+  - first:
+      213: 533953951887482050
+    second: Ryuga_3_2
+  - first:
+      213: -1391186894424306560
+    second: Ryuga_3_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +109,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NPC1_4_0
+      name: Ryuga_3_0
       rect:
         serializedVersion: 2
-        x: 1
-        y: 0
-        width: 38
-        height: 60
+        x: 0
+        y: 3
+        width: 39
+        height: 54
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +124,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c69a4e2a1211cbca0800000000000000
-      internalID: -5999901767399855764
+      spriteID: c500acdc812f9beb0800000000000000
+      internalID: -4703462147466067876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ryuga_3_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d45ae7ead5e2c30800000000000000
+      internalID: 4336506495234821493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ryuga_3_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc5bac4a4cf86700800000000000000
+      internalID: 533953951887482050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ryuga_3_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c09ade3e281bce0800000000000000
+      internalID: -1391186894424306560
       vertices: []
       indices: 
       edges: []
@@ -135,7 +210,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NPC1_4_0: -5999901767399855764
+      Ryuga_3_0: -4703462147466067876
+      Ryuga_3_1: 4336506495234821493
+      Ryuga_3_2: 533953951887482050
+      Ryuga_3_3: -1391186894424306560
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

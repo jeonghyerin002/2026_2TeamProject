@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 414d47a368e2e1145b627263afb47b90
+guid: f77f9f0ff9cff3f48b1aaa6fa1dcc48e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8102951444620116559
-    second: NPC2_2_0
+      213: -1186574672538923045
+    second: Gaju
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 128
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -96,17 +96,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NPC2_2_0
+      name: Gaju
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1
-        width: 40
-        height: 59
+        x: 3
+        y: 0
+        width: 29
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1bdfd27a7988c8f80800000000000000
-      internalID: -8102951444620116559
+      spriteID: bdf87df3f90788fe0800000000000000
+      internalID: -1186574672538923045
       vertices: []
       indices: 
       edges: []
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NPC2_2_0: -8102951444620116559
+      Gaju: -1186574672538923045
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

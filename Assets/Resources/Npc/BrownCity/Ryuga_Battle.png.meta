@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 45fdd38c4e9b2f44088e295a47501aac
+guid: 68e5fcee219ab4844b44c18afb87a512
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4910479200591586765
-    second: NPC2_4_0
+      213: -5414498893569429425
+    second: Ryuga_Battle
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NPC2_4_0
+      name: Ryuga_Battle
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1
-        width: 40
-        height: 59
+        x: 1
+        y: 3
+        width: 39
+        height: 54
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: dc5a43ce0d6852440800000000000000
-      internalID: 4910479200591586765
+      spriteID: f407c0c81f5dbd4b0800000000000000
+      internalID: -5414498893569429425
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NPC2_4_0: 4910479200591586765
+      Ryuga_Battle: -5414498893569429425
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

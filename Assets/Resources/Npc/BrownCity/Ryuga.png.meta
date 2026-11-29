@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 68e5fcee219ab4844b44c18afb87a512
+guid: 2ab97f3b7e532444c8b82825627df88a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5414498893569429425
-    second: NPC4_0
+      213: -5495641932290831583
+    second: Ryuga
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 128
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -96,17 +96,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NPC4_0
+      name: Ryuga
       rect:
         serializedVersion: 2
-        x: 1
-        y: 3
-        width: 39
-        height: 54
+        x: 4
+        y: 0
+        width: 26
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f407c0c81f5dbd4b0800000000000000
-      internalID: -5414498893569429425
+      spriteID: 12b401d97ce8bb3b0800000000000000
+      internalID: -5495641932290831583
       vertices: []
       indices: 
       edges: []
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NPC4_0: -5414498893569429425
+      Ryuga: -5495641932290831583
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

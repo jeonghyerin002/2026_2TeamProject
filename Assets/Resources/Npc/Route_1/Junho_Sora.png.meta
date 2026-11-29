@@ -116,7 +116,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Route_1_Junho
+      name: Junho_Sora_Junho
       rect:
         serializedVersion: 2
         x: 7
@@ -138,7 +138,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Route_1_Sora
+      name: Junho_Sora_Sora
       rect:
         serializedVersion: 2
         x: 39
@@ -173,8 +173,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Route_1_Junho: -3192555353740433757
-      Route_1_Sora: 2524866087240295645
+      Junho_Sora_Junho: -3192555353740433757
+      Junho_Sora_Sora: 2524866087240295645
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

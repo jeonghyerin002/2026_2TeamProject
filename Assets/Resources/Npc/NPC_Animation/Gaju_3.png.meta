@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e4d4986e55fabe644951c936ad26124d
+guid: 1f207c5679585c7499c12a4bd17a62ac
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8801421864487500016
-    second: Sora_0
+      213: 5250092388497002188
+    second: Gaju_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -96,40 +96,27 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Battle_Sora
+      name: Gaju_3
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 36
-        height: 42
+        y: 6
+        width: 40
+        height: 48
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 017cdd832711bd580800000000000000
-      internalID: -8801421864487500016
+      spriteID: cce885e06331cd840800000000000000
+      internalID: 5250092388497002188
       vertices: []
       indices: 
       edges: []
@@ -138,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: fcad05a8ea11e2f46934636ed64ad582
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Battle_Sora: -8801421864487500016
+      Gaju_3: 5250092388497002188
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

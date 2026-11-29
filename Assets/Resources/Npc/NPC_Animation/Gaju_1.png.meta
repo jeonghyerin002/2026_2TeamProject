@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 99749625cefdc544d98435dec4c52ccc
+guid: 49c4338b284e18d479c6e52cabb268d0
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7396426279262366514
-    second: NPC2_3_0
+      213: -6903355185876814432
+    second: Gaju_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NPC2_3_0
+      name: Gaju_1
       rect:
         serializedVersion: 2
         x: 0
-        y: 1
+        y: 6
         width: 40
-        height: 59
+        height: 47
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 23b2cc6538265a660800000000000000
-      internalID: 7396426279262366514
+      spriteID: 0a53673b80b5230a0800000000000000
+      internalID: -6903355185876814432
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NPC2_3_0: 7396426279262366514
+      Gaju_1: -6903355185876814432
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

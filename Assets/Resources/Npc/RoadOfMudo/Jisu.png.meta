@@ -1,13 +1,10 @@
 fileFormatVersion: 2
-guid: 87eb8b96b16c37640b1080452cebeff5
+guid: 02950a0c718230d4b8df2187c3d679d6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7096432108715477898
-    second: NPC3_5_0
-  - first:
-      213: -6337922179582152679
-    second: NPC3_5_1
+      213: -1813709614754848728
+    second: Jisu
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -40,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -75,7 +72,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 128
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -99,17 +96,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NPC3_5_0
+      name: Jisu
       rect:
         serializedVersion: 2
-        x: 0
-        y: 6
-        width: 40
-        height: 47
+        x: 5
+        y: 0
+        width: 23
+        height: 31
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -118,30 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a8b89a487679b7260800000000000000
-      internalID: 7096432108715477898
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NPC3_5_1
-      rect:
-        serializedVersion: 2
-        x: 1
-        y: 48
-        width: 7
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 910bfef7b5d2b08a0800000000000000
-      internalID: -6337922179582152679
+      spriteID: 820a3def6b864d6e0800000000000000
+      internalID: -1813709614754848728
       vertices: []
       indices: 
       edges: []
@@ -160,8 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NPC3_5_0: 7096432108715477898
-      NPC3_5_1: -6337922179582152679
+      Jisu: -1813709614754848728
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

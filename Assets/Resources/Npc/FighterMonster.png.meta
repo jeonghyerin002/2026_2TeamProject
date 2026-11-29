@@ -4,7 +4,7 @@ TextureImporter:
   internalIDToNameTable:
   - first:
       213: 3452586179039121783
-    second: FighterMonster_0
+    second: FighterMonster
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,7 +100,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: FighterMonster_0
+      name: FighterMonster
       rect:
         serializedVersion: 2
         x: 7
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      FighterMonster_0: 3452586179039121783
+      FighterMonster: 3452586179039121783
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

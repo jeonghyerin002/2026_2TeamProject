@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 487746a1c60090d4293fa794b1ef5236
+guid: 99749625cefdc544d98435dec4c52ccc
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5711729372589039601
-    second: NPC2_1_0
+      213: 7396426279262366514
+    second: Jisu_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,7 +100,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NPC2_1_0
+      name: Jisu_3
       rect:
         serializedVersion: 2
         x: 0
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1ff95523a93244f40800000000000000
-      internalID: 5711729372589039601
+      spriteID: 23b2cc6538265a660800000000000000
+      internalID: 7396426279262366514
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NPC2_1_0: 5711729372589039601
+      Jisu_3: 7396426279262366514
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

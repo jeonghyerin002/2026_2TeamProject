@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1ddce3845f3c7b443a0df154aa1b6ebf
+guid: a36a8e898c3f8dc49bfa46a367cd0a2e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5444564357936889437
-    second: FightNPC1_0
+      213: 3245461887767338086
+    second: Jinsu_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 128
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -96,30 +96,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: FightNPC1_0
+      name: Jinsu_5
       rect:
         serializedVersion: 2
-        x: 6
+        x: 1
         y: 0
-        width: 21
-        height: 31
+        width: 38
+        height: 60
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d5eb49fdf6afe8b40800000000000000
-      internalID: 5444564357936889437
+      spriteID: 66cd07844623a0d20800000000000000
+      internalID: 3245461887767338086
       vertices: []
       indices: 
       edges: []
@@ -148,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      FightNPC1_0: 5444564357936889437
+      Jinsu_5: 3245461887767338086
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

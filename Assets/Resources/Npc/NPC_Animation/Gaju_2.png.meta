@@ -4,7 +4,7 @@ TextureImporter:
   internalIDToNameTable:
   - first:
       213: -1780999429524869973
-    second: NPC3_2_0
+    second: Gaju_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,7 +100,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NPC3_2_0
+      name: Gaju_2
       rect:
         serializedVersion: 2
         x: 0
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NPC3_2_0: -1780999429524869973
+      Gaju_2: -1780999429524869973
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

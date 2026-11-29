@@ -1,19 +1,10 @@
 fileFormatVersion: 2
-guid: d920b5f3d668cac41b1f40b2d1282dbf
+guid: d5cfe2394b600d2498330a18ec188ba0
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4703462147466067876
-    second: NPC4_3_0
-  - first:
-      213: 4336506495234821493
-    second: NPC4_3_1
-  - first:
-      213: 533953951887482050
-    second: NPC4_3_2
-  - first:
-      213: -1391186894424306560
-    second: NPC4_3_3
+      213: -6913482279242912911
+    second: Jinsu_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -109,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NPC4_3_0
+      name: Jinsu_3
       rect:
         serializedVersion: 2
-        x: 0
-        y: 3
-        width: 39
-        height: 54
+        x: 1
+        y: 0
+        width: 38
+        height: 60
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -124,74 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c500acdc812f9beb0800000000000000
-      internalID: -4703462147466067876
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NPC4_3_1
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 14
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 57d45ae7ead5e2c30800000000000000
-      internalID: 4336506495234821493
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NPC4_3_2
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 10
-        width: 5
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2cc5bac4a4cf86700800000000000000
-      internalID: 533953951887482050
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NPC4_3_3
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 6
-        width: 5
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 08c09ade3e281bce0800000000000000
-      internalID: -1391186894424306560
+      spriteID: 17ba4c80f706e00a0800000000000000
+      internalID: -6913482279242912911
       vertices: []
       indices: 
       edges: []
@@ -210,10 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NPC4_3_0: -4703462147466067876
-      NPC4_3_1: 4336506495234821493
-      NPC4_3_2: 533953951887482050
-      NPC4_3_3: -1391186894424306560
+      Jinsu_3: -6913482279242912911
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

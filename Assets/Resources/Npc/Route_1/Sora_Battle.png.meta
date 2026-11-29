@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 02950a0c718230d4b8df2187c3d679d6
+guid: e4d4986e55fabe644951c936ad26124d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1813709614754848728
-    second: FightNPC2_0
+      213: -8801421864487500016
+    second: Sora_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -72,7 +72,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 128
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -113,23 +113,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: FightNPC2_0
+      name: Sora_Battle
       rect:
         serializedVersion: 2
-        x: 5
+        x: 0
         y: 0
-        width: 23
-        height: 31
+        width: 36
+        height: 42
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 820a3def6b864d6e0800000000000000
-      internalID: -1813709614754848728
+      spriteID: 017cdd832711bd580800000000000000
+      internalID: -8801421864487500016
       vertices: []
       indices: 
       edges: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: fcad05a8ea11e2f46934636ed64ad582
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      FightNPC2_0: -1813709614754848728
+      Sora_Battle: -8801421864487500016
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
