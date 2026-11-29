@@ -12,6 +12,9 @@ public class PlayerController : MonoBehaviour
     [Header("Movement Settings")]
     public float moveSpeed = 2f;
 
+    // 저장 복귀용 플레이어에서 원본 Player 프리팹의 전투 인트로 사용
+    [SerializeField] private BattleIntroView battleIntroTemplate;
+
     private Rigidbody2D rb;
     private Vector2 moveInput;
     private bool isFacingRight = true;
@@ -40,6 +43,17 @@ public class PlayerController : MonoBehaviour
 
     // 저장 및 복원에서 사용하는 현재 좌우 방향.
     public bool IsFacingRight => isFacingRight;
+
+
+    // 씬에 배치된 플레이어와 저장에서 생성된 플레이어의 인트로 참조 조회
+    internal BattleIntroView GetBattleIntroTemplate()
+    {
+        // 외부 프리팹 참조가 없는 플레이어는 비활성 자식의 인스턴스를 사용
+        return battleIntroTemplate != null
+            ? battleIntroTemplate
+            : GetComponentInChildren<BattleIntroView>(true);
+    }
+
 
     // 싱글톤과 물리 참조를 준비하고 Scene 이동 후에도 유지한다
     private void Awake()

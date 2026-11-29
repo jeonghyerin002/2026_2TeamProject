@@ -29,3 +29,5 @@ MonoBehaviour:
   battleSprite: {fileID: 3452586179039121783, guid: 6fdd24cb647a23243b84c89244fc046a, type: 3}
   battleLaunch: {x: 0.5, y: 0.5}
   battleHit: {x: 0.5, y: 0.5}
+  battlePortrait: {fileID: 3452586179039121783, guid: 6fdd24cb647a23243b84c89244fc046a, type: 3}
+  battlePortraitHeadHeight: 20

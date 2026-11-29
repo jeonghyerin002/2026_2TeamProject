@@ -489,7 +489,7 @@ public class NPCInteraction : MonoBehaviour
         // 전투 요청부터 초상화와 씬 전환에 걸쳐 이동 제한
         var wasMovementEnabled = player.IsMovementEnabled;
         player.SetMovementEnabled(false);
-        var battleIntro = player.GetComponentInChildren<BattleIntroView>(true);
+        var battleIntro = player.GetBattleIntroTemplate();
 
         if (!SceneFadeIn.LoadBattleScene(battleSceneName, playerData.Character, battleData, battleIntro))
         {

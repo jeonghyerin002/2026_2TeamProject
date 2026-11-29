@@ -142,6 +142,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   moveSpeed: 2
+  battleIntroTemplate: {fileID: 9300000803, guid: 48c6521a53aa920488cdad3e25dd7fad, type: 3}
 --- !u!114 &8759812289304951351
 MonoBehaviour:
   m_ObjectHideFlags: 0

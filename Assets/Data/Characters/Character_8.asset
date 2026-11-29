@@ -30,3 +30,5 @@ MonoBehaviour:
   battleLaunch: {x: 0.5, y: 0.5}
   battleHit: {x: 0.5, y: 0.5}
   battleIntroClip: {fileID: 7400000, guid: 482df64216244fcba70d296bc27c8d88, type: 2}
+  battlePortrait: {fileID: -6903355185876814432, guid: 49c4338b284e18d479c6e52cabb268d0, type: 3}
+  battlePortraitHeadHeight: 34
