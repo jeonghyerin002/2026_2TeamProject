@@ -96,6 +96,9 @@ public sealed class BattleSceneController : MonoBehaviour
         enemyImage.sprite = enemy.BattleSprite;
         enemyImage.preserveAspect = true;
 
+        // 현재 NPC의 선택적 입장 클립과 공용 UI 이미지 연결
+        battleFlow.SetEnemyIntro(enemyImage, enemy.BattleIntroClip);
+
         // 양측 원본 데이터를 전투 시스템에 전달한다
         battleSystem.SetPlayer(playerData.Character, playerData.EquippedAether, playerData.GetBattleAethers(), playerData.Weapon, playerData.Level);
         // 이전 전투와 저장 파일에서 보관한 PP를 새 전투에 전달

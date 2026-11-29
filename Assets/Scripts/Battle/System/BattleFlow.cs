@@ -28,6 +28,13 @@ public class BattleFlow : MonoBehaviour
     private Coroutine turnRoutine;
     private bool running;
 
+    // 페이드 이후 첫 턴을 열기 전 NPC 입장 재생 상태
+    private Image enemyIntroImage;
+    private AnimationClip enemyIntroClip;
+    private Coroutine enemyIntroRoutine;
+    private float enemyIntroElapsed;
+    private bool hasStarted;
+
     public event Action<BattleState, BattleState, SkillData> AnimationRequested;
     public event Action PresentationEnded;
     public bool IsBusy => running;
@@ -42,12 +49,25 @@ public class BattleFlow : MonoBehaviour
 
         battleSystem.Message += QueueMessage;
         battleSystem.StateChanged += RefreshState;
+
+        // 초기 시작 이후 다시 활성화된 경우 입장 연출 재개
+        if (hasStarted && enemyIntroClip != null)
+        {
+            enemyIntroRoutine = StartCoroutine(PlayEnemyIntro());
+        }
     }
 
     // 진행 중 Coroutine과 이벤트 구독을 정리한다
     private void OnDisable()
     {
         bool interrupted = running;
+
+        // 비활성 상태에서는 입장 재생을 멈추고 다음 활성화까지 진행 시간 보관
+        if (enemyIntroRoutine != null)
+        {
+            StopCoroutine(enemyIntroRoutine);
+            enemyIntroRoutine = null;
+        }
 
         if (turnRoutine != null)
             StopCoroutine(turnRoutine);
@@ -70,15 +90,71 @@ public class BattleFlow : MonoBehaviour
         battleSystem.StateChanged -= RefreshState;
     }
 
-    // 준비된 원본 데이터로 전투를 시작한다
+
+    // 입장 클립 유무에 따라 첫 전투의 시작 시점 결정
     private void Start()
     {
+        hasStarted = true;
+
+        // 클립 미설정 및 Battle 씬 단독 실행의 기존 시작 경로
+        if (enemyIntroClip == null)
+        {
+            StartBattle();
+            return;
+        }
+
+        enemyIntroRoutine = StartCoroutine(PlayEnemyIntro());
+    }
+
+
+    // 배틀씬 초기 설정에서 NPC 입장 연출 수신
+    internal void SetEnemyIntro(Image image, AnimationClip clip)
+    {
+        // 원본 클립과 씬의 표시 대상 보관
+        enemyIntroImage = image;
+        enemyIntroClip = clip;
+    }
+
+
+    // 씬 페이드 완료 후 클립을 한 번 평가하고 첫 턴 시작
+    private IEnumerator PlayEnemyIntro()
+    {
+        // 코루틴 핸들 등록 이후 기존 씬 전환의 잠금 해제 대기
+        do
+        {
+            yield return null;
+        } while (SceneFadeIn.IsTransitioning);
+
+        // 키프레임을 첫 주기 안에서만 평가해 반복 설정과 무관하게 한 번 재생
+        while (enemyIntroImage != null && enemyIntroClip != null && enemyIntroElapsed < enemyIntroClip.length)
+        {
+            enemyIntroClip.SampleAnimation(enemyIntroImage.gameObject, enemyIntroElapsed);
+            yield return null;
+            enemyIntroElapsed += Time.unscaledDeltaTime;
+        }
+
+        // 정상 완료 시 마지막 자세 적용 및 전투 시작 전 재생 상태 정리
+        if (enemyIntroImage != null && enemyIntroClip != null && !enemyIntroClip.isLooping)
+        {
+            enemyIntroClip.SampleAnimation(enemyIntroImage.gameObject, enemyIntroClip.length);
+        }
+
+        enemyIntroClip = null;
+        enemyIntroImage = null;
+        enemyIntroRoutine = null;
         StartBattle();
     }
+
 
     // 진행 중인 연출을 정리하고 전투를 초기화한다
     public void StartBattle()
     {
+        // 입장 재생 중 중복 시작 요청 차단
+        if (enemyIntroRoutine != null)
+        {
+            return;
+        }
+
         if (battleSystem == null)
         {
             Debug.LogError("BattleFlow: BattleSystem을 연결하세요.");

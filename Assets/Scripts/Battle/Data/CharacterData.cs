@@ -22,6 +22,10 @@ public class CharacterData : ScriptableObject
     [SerializeField] private Vector2 battleLaunch = new(0.5f, 0.5f); // 실제 표시 이미지의 왼쪽 아래가 (0, 0)인 발사 지점, 바깥 좌표도 허용
     [SerializeField] private Vector2 battleHit = new(0.5f, 0.5f);    // 실제 표시 이미지 안에서 스킬이 닿을 몸 부위
 
+    // NPC 배틀씬 입장 연출
+    [Tooltip("Battle 씬의 Enemy Position UI Image에 재생할 입장 클립")]
+    [SerializeField] private AnimationClip battleIntroClip;
+
 
     public int CharacterId => characterid;
     public string Charactername => charactername;
@@ -40,6 +44,7 @@ public class CharacterData : ScriptableObject
     public Sprite BattleSprite => battleSprite;
     public Vector2 BattleLaunch => battleLaunch;
     public Vector2 BattleHit => battleHit;
+    public AnimationClip BattleIntroClip => battleIntroClip;
     public bool IsValid => aether != null && aether.itemId == aetherid &&
         (weaponid == 0 ? weapon == null : weapon != null && weapon.ItemId == weaponid);
 }
