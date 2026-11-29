@@ -22,6 +22,7 @@ public sealed class SceneFadeIn : MonoBehaviour
     private Canvas overlayCanvas;
     private Image overlayImage;
     private Coroutine fadeRoutine;
+    private Coroutine impactFadeRoutine;
     private BattleIntroView battleIntro;
     // 현재 Play 세션의 전환 소유자와 중복 로딩 방지 상태
     private static SceneFadeIn instance;
@@ -216,10 +217,20 @@ public sealed class SceneFadeIn : MonoBehaviour
             {
                 // 대치 화면을 검은 오버레이 뒤에 배치해 패널까지 함께 암전
                 overlayImage.color = Color.clear;
-                yield return battleIntro.Play(overlayImage.rectTransform);
+                yield return battleIntro.Play(overlayImage.rectTransform, BeginImpactFade);
             }
 
-            yield return FadeTo(1f);
+            // 초상화가 있는 전투에서는 접촉 시 시작한 암전의 완료를 기다림
+            if (impactFadeRoutine != null)
+            {
+                yield return impactFadeRoutine;
+                impactFadeRoutine = null;
+            }
+            else
+            {
+                yield return FadeTo(1f);
+            }
+
             ClearBattleIntro();
             if (!string.IsNullOrWhiteSpace(transitionText))
             {
@@ -251,9 +262,24 @@ public sealed class SceneFadeIn : MonoBehaviour
     }
 
 
-    // 암전 완료 또는 전환 중단 시 임시 초상화 UI 정리
+    // 최초 접촉부터 반동과 함께 공통 암전 재생
+    private void BeginImpactFade()
+    {
+        // 전환 종료 또는 중단에서 관리할 실행 핸들 보관
+        impactFadeRoutine = StartCoroutine(FadeTo(1f));
+    }
+
+
+    // 암전 완료 또는 전환 중단 시 임시 초상화 UI와 동시 재생 정리
     private void ClearBattleIntro()
     {
+        if (impactFadeRoutine != null)
+        {
+            // 전환이 취소된 뒤 오버레이를 계속 변경하지 않도록 중단
+            StopCoroutine(impactFadeRoutine);
+            impactFadeRoutine = null;
+        }
+
         if (battleIntro == null)
         {
             return;
