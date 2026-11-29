@@ -3,7 +3,9 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Animations;
 using UnityEngine.Events;
+using UnityEngine.Playables;
 using UnityEngine.UI;
 
 /// <summary>입력과 전투 규칙을 연결하고 문구, 애니메이션, HP 변화를 순서대로 연출한다</summary>
@@ -29,10 +31,14 @@ public class BattleFlow : MonoBehaviour
     private bool running;
 
     // 페이드 이후 첫 턴을 열기 전 NPC 입장 재생 상태
+    private const int EnemyIntroPlayCount = 2;
     private Image enemyIntroImage;
     private AnimationClip enemyIntroClip;
+    private Sprite enemyBattleSprite;
+    private PlayableGraph enemyIntroGraph;
     private Coroutine enemyIntroRoutine;
     private float enemyIntroElapsed;
+    private int enemyIntroPlaysCompleted;
     private bool hasStarted;
 
     public event Action<BattleState, BattleState, SkillData> AnimationRequested;
@@ -68,6 +74,8 @@ public class BattleFlow : MonoBehaviour
             StopCoroutine(enemyIntroRoutine);
             enemyIntroRoutine = null;
         }
+
+        ReleaseEnemyIntroGraph();
 
         if (turnRoutine != null)
             StopCoroutine(turnRoutine);
@@ -113,6 +121,7 @@ public class BattleFlow : MonoBehaviour
         // 원본 클립과 씬의 표시 대상 보관
         enemyIntroImage = image;
         enemyIntroClip = clip;
+        enemyBattleSprite = image.sprite;
     }
 
 
@@ -125,24 +134,64 @@ public class BattleFlow : MonoBehaviour
             yield return null;
         } while (SceneFadeIn.IsTransitioning);
 
-        // 키프레임을 첫 주기 안에서만 평가해 반복 설정과 무관하게 한 번 재생
-        while (enemyIntroImage != null && enemyIntroClip != null && enemyIntroElapsed < enemyIntroClip.length)
+        // Enemy Position의 Animator에 클립을 연결해 UI 스프라이트 키를 평가
+        if (enemyIntroImage != null && enemyIntroClip != null && !enemyIntroClip.legacy && enemyIntroClip.length > 0f)
         {
-            enemyIntroClip.SampleAnimation(enemyIntroImage.gameObject, enemyIntroElapsed);
-            yield return null;
-            enemyIntroElapsed += Time.unscaledDeltaTime;
+            if (!enemyIntroImage.TryGetComponent(out Animator animator))
+            {
+                animator = enemyIntroImage.gameObject.AddComponent<Animator>();
+                animator.cullingMode = AnimatorCullingMode.AlwaysAnimate;
+            }
+
+            var playable = AnimationPlayableUtilities.PlayClip(animator, enemyIntroClip, out enemyIntroGraph);
+            enemyIntroGraph.SetTimeUpdateMode(DirectorUpdateMode.Manual);
+
+            // 매 주기의 첫 프레임부터 재생하고 두 주기가 끝날 때까지 전투 입력 대기
+            var clipLength = enemyIntroClip.length;
+
+            while (enemyIntroImage != null && enemyIntroPlaysCompleted < EnemyIntroPlayCount)
+            {
+                playable.SetTime(enemyIntroElapsed);
+                enemyIntroGraph.Evaluate(0f);
+                yield return null;
+                enemyIntroElapsed += Time.unscaledDeltaTime;
+
+                // 주기 경계를 넘는 프레임에도 다음 재생의 시작 프레임 보존
+                if (enemyIntroElapsed >= clipLength)
+                {
+                    enemyIntroElapsed = 0f;
+                    enemyIntroPlaysCompleted++;
+                }
+            }
+        }
+        else
+        {
+            Debug.LogWarning("BattleFlow: NPC 입장에는 길이가 0보다 큰 비 Legacy 클립과 Enemy Image가 필요합니다.", this);
         }
 
-        // 정상 완료 시 마지막 자세 적용 및 전투 시작 전 재생 상태 정리
-        if (enemyIntroImage != null && enemyIntroClip != null && !enemyIntroClip.isLooping)
-        {
-            enemyIntroClip.SampleAnimation(enemyIntroImage.gameObject, enemyIntroClip.length);
-        }
-
+        // 클립의 마지막 샘플에 의존하지 않고 기본 전투 이미지 복원 후 첫 턴 시작
+        ReleaseEnemyIntroGraph();
         enemyIntroClip = null;
         enemyIntroImage = null;
+        enemyBattleSprite = null;
         enemyIntroRoutine = null;
         StartBattle();
+    }
+
+
+    // 배틀 시작 또는 비활성화 시 입장 애니메이션 출력 해제
+    private void ReleaseEnemyIntroGraph()
+    {
+        // 재생 그래프를 끊은 다음 기본 스프라이트를 UI에 다시 적용
+        if (enemyIntroGraph.IsValid())
+        {
+            enemyIntroGraph.Destroy();
+        }
+
+        if (enemyIntroImage != null)
+        {
+            enemyIntroImage.sprite = enemyBattleSprite;
+        }
     }
 
 

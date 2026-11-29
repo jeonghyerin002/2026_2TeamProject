@@ -29,3 +29,4 @@ MonoBehaviour:
   battleSprite: {fileID: -2256948484998397059, guid: 57b1e5d08436dce449db7c6951ebfdd9, type: 3}
   battleLaunch: {x: 0.5, y: 0.5}
   battleHit: {x: 0.5, y: 0.5}
+  battleIntroClip: {fileID: 7400000, guid: acc51b5cc3c14d7f9d254c4416b5fc5c, type: 2}
