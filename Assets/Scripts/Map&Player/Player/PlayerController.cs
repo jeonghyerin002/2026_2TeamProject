@@ -149,9 +149,9 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        if (!movementEnabled || PlayerMenuUI.BlocksWorldInput || GameSaveSystem.IsBusy || Time.timeScale == 0f || moveInput.sqrMagnitude == 0f)
+        if (!movementEnabled || SceneFadeIn.IsTransitioning || PlayerMenuUI.BlocksWorldInput || GameSaveSystem.IsBusy || Time.timeScale == 0f || moveInput.sqrMagnitude == 0f)
         {
-            if (PlayerMenuUI.BlocksWorldInput || GameSaveSystem.IsBusy || Time.timeScale == 0f)
+            if (SceneFadeIn.IsTransitioning || PlayerMenuUI.BlocksWorldInput || GameSaveSystem.IsBusy || Time.timeScale == 0f)
             {
                 moveInput = Vector2.zero;
                 isFasted = false;
@@ -198,11 +198,11 @@ public class PlayerController : MonoBehaviour
     // 마지막으로 누른 키 우선 및 같은 프레임의 동시 입력은 수평 우선
     private void ReadKeyboardMovement()
     {
-        // 입력 차단 중 이전 방향 우선순위 제거
+        // 페이드 전환과 기존 입력 차단 중 이전 방향 우선순위 제거
         var keyboard = Keyboard.current;
 
         if (keyboard == null || moveAction == null || !moveAction.enabled || !isActiveAndEnabled ||
-            !movementEnabled || PlayerMenuUI.BlocksWorldInput || GameSaveSystem.IsBusy || Time.timeScale == 0f)
+            !movementEnabled || SceneFadeIn.IsTransitioning || PlayerMenuUI.BlocksWorldInput || GameSaveSystem.IsBusy || Time.timeScale == 0f)
         {
             moveInput = Vector2.zero;
             leftInputFrame = rightInputFrame = upInputFrame = downInputFrame = 0;
@@ -262,7 +262,7 @@ public class PlayerController : MonoBehaviour
     // 이동 가능 상태에 따라 방향 입력을 저장한다
     private void OnMove(InputValue value)
     {
-        if (!isActiveAndEnabled || !movementEnabled || PlayerMenuUI.BlocksWorldInput || GameSaveSystem.IsBusy || Time.timeScale == 0f)
+        if (!isActiveAndEnabled || !movementEnabled || SceneFadeIn.IsTransitioning || PlayerMenuUI.BlocksWorldInput || GameSaveSystem.IsBusy || Time.timeScale == 0f)
         {
             moveInput = Vector2.zero;
             return;
@@ -275,13 +275,14 @@ public class PlayerController : MonoBehaviour
     // 이동 가능 상태에서만 달리기 입력을 저장한다
     private void OnSprint(InputValue value)
     {
-        isFasted = isActiveAndEnabled && movementEnabled && !PlayerMenuUI.BlocksWorldInput && !GameSaveSystem.IsBusy && Time.timeScale != 0f && value.isPressed;
+        isFasted = isActiveAndEnabled && movementEnabled && !SceneFadeIn.IsTransitioning && !PlayerMenuUI.BlocksWorldInput && !GameSaveSystem.IsBusy && Time.timeScale != 0f && value.isPressed;
     }
 
-    // 물리 프레임마다 플레이어 이동 속도를 적용한다
+    // 페이드 완료 전 물리 이동 차단 및 평상시 이동 속도 적용
     private void FixedUpdate()
     {
-        if (!movementEnabled || PlayerMenuUI.BlocksWorldInput || GameSaveSystem.IsBusy)
+        // 목적지 로딩에서 이동을 허용해도 공통 페이드 종료까지 속도 초기화
+        if (!movementEnabled || SceneFadeIn.IsTransitioning || PlayerMenuUI.BlocksWorldInput || GameSaveSystem.IsBusy)
         {
             rb.linearVelocity = Vector2.zero;
             return;
