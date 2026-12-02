@@ -1007,7 +1007,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Door
   sceneName: PlayerHome
   targetSpawnID: PlayerHome
-  returnSpawnID: PalletTown
+  returnSpawnID: PalletTown3
   requiresEquippedWeapon: 0
   weaponGate: {fileID: 0}
 --- !u!212 &1953620391

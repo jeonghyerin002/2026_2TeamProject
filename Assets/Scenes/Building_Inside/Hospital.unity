@@ -1265,7 +1265,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Door
   sceneName: Hospital
   targetSpawnID: Hospital
-  returnSpawnID: BrownCity
+  returnSpawnID: SpawnPoint_FromHospital
   requiresEquippedWeapon: 0
   weaponGate: {fileID: 0}
 --- !u!212 &2111788014
