@@ -1,34 +1,46 @@
 fileFormatVersion: 2
-guid: c8dbdab49cedea04da78554a6c02d8d0
+guid: b459d26444d90744aaa7b719cf66bddd
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5310929614787480217
-    second: NPCset_0
+      213: -4670689541596193228
+    second: NPCSheet_0
   - first:
-      213: 8192182115895224422
-    second: NPCset_1
+      213: 6944188643048280622
+    second: NPCSheet_1
   - first:
-      213: -7601096419347990837
-    second: NPCset_2
+      213: -9109828335083029096
+    second: NPCSheet_2
   - first:
-      213: -8884165361282392325
-    second: NPCset_3
+      213: -5192034190799771585
+    second: NPCSheet_3
   - first:
-      213: -7646279822335164682
-    second: NPCset_4
+      213: 7906121305908148406
+    second: NPCSheet_4
   - first:
-      213: 468557559993956345
-    second: NPCset_5
+      213: -3126416879641823018
+    second: NPCSheet_5
   - first:
-      213: 3030060707600818857
-    second: NPCset_6
+      213: -7019368824089715119
+    second: NPCSheet_6
   - first:
-      213: -3547703045571387650
-    second: NPCset_7
+      213: -8293084972092376250
+    second: NPCSheet_7
   - first:
-      213: 1831026547491950002
-    second: NPCset_8
+      213: 1302215562497369014
+    second: NPCSheet_8
+  - first:
+      213: 1273118009775414008
+    second: NPCSheet_9
+  - first:
+      213: -7251596539740746075
+    second: NPCSheet_10
+  - first:
+      213: -6013428952433800226
+    second: NPCSheet_11
+  - first:
+      213: 1286545999523664485
+    second: NPCSheet_12
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -124,11 +136,11 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NPCset_0
+      name: NPCSheet_0
       rect:
         serializedVersion: 2
         x: 1
-        y: 111
+        y: 143
         width: 31
         height: 32
       alignment: 0
@@ -139,18 +151,62 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7657d7367a9cb46b0800000000000000
-      internalID: -5310929614787480217
+      spriteID: 43ed609bb906e2fb0800000000000000
+      internalID: -4670689541596193228
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCset_1
+      name: NPCSheet_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 111
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22d13a67c6be5060800000000000000
+      internalID: 6944188643048280622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPCSheet_2
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 79
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d769a2563639180800000000000000
+      internalID: -9109828335083029096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPCSheet_3
       rect:
         serializedVersion: 2
         x: 34
-        y: 111
+        y: 143
         width: 29
         height: 32
       alignment: 0
@@ -161,18 +217,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6682e39fa3a70b170800000000000000
-      internalID: 8192182115895224422
+      spriteID: f3862bb796032f7b0800000000000000
+      internalID: -5192034190799771585
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCset_2
+      name: NPCSheet_4
       rect:
         serializedVersion: 2
         x: 63
-        y: 111
+        y: 143
         width: 33
         height: 32
       alignment: 0
@@ -183,107 +239,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bc6f445341b738690800000000000000
-      internalID: -7601096419347990837
+      spriteID: 6b87dc5707f28bd60800000000000000
+      internalID: 7906121305908148406
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCset_3
+      name: NPCSheet_5
       rect:
         serializedVersion: 2
-        x: 67
-        y: 77
-        width: 30
-        height: 34
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bfedeea9caa15b480800000000000000
-      internalID: -8884165361282392325
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NPCset_4
-      rect:
-        serializedVersion: 2
-        x: 4
-        y: 43
-        width: 26
-        height: 34
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6feb9786305f2e590800000000000000
-      internalID: -7646279822335164682
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NPCset_5
-      rect:
-        serializedVersion: 2
-        x: 6
-        y: 77
-        width: 21
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9f773484e96a08600800000000000000
-      internalID: 468557559993956345
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NPCset_6
-      rect:
-        serializedVersion: 2
-        x: 38
-        y: 77
-        width: 23
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9a26a6cd820fc0a20800000000000000
-      internalID: 3030060707600818857
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NPCset_7
-      rect:
-        serializedVersion: 2
-        x: 100
-        y: 77
-        width: 26
+        x: 65
+        y: 111
+        width: 31
         height: 33
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -293,17 +261,149 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: efe552860e604cec0800000000000000
-      internalID: -3547703045571387650
+      spriteID: 6d8f925996cbc94d0800000000000000
+      internalID: -3126416879641823018
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCset_8
+      name: NPCSheet_6
       rect:
         serializedVersion: 2
-        x: 103
+        x: 97
+        y: 111
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e5ea4ae31369e90800000000000000
+      internalID: -7019368824089715119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPCSheet_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 79
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bbd42182b09ec80800000000000000
+      internalID: -8293084972092376250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPCSheet_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 47
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b324a79726621210800000000000000
+      internalID: 1302215562497369014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPCSheet_9
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 47
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fad0d9a5160ba110800000000000000
+      internalID: 1273118009775414008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPCSheet_10
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 47
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae0d422e572d5b90800000000000000
+      internalID: -7251596539740746075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPCSheet_11
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 47
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb42207a320c8ca0800000000000000
+      internalID: -6013428952433800226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPCSheet_12
+      rect:
+        serializedVersion: 2
+        x: 5
         y: 0
         width: 37
         height: 47
@@ -315,8 +415,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2bd419991fc196910800000000000000
-      internalID: 1831026547491950002
+      spriteID: 562dec825cabad110800000000000000
+      internalID: 1286545999523664485
       vertices: []
       indices: 
       edges: []
@@ -335,15 +435,19 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NPCset_0: -5310929614787480217
-      NPCset_1: 8192182115895224422
-      NPCset_2: -7601096419347990837
-      NPCset_3: -8884165361282392325
-      NPCset_4: -7646279822335164682
-      NPCset_5: 468557559993956345
-      NPCset_6: 3030060707600818857
-      NPCset_7: -3547703045571387650
-      NPCset_8: 1831026547491950002
+      NPCSheet_0: -4670689541596193228
+      NPCSheet_1: 6944188643048280622
+      NPCSheet_10: -7251596539740746075
+      NPCSheet_11: -6013428952433800226
+      NPCSheet_12: 1286545999523664485
+      NPCSheet_2: -9109828335083029096
+      NPCSheet_3: -5192034190799771585
+      NPCSheet_4: 7906121305908148406
+      NPCSheet_5: -3126416879641823018
+      NPCSheet_6: -7019368824089715119
+      NPCSheet_7: -8293084972092376250
+      NPCSheet_8: 1302215562497369014
+      NPCSheet_9: 1273118009775414008
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
