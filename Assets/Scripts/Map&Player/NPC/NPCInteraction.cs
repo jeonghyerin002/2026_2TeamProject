@@ -1,11 +1,10 @@
 ﻿using UnityEngine;
-using UnityEngine.InputSystem;
 using System.Collections.Generic;
 using UnityEngine.SceneManagement;
 using UnityEngine.Serialization;
 
 /// <summary>NPC 대화 완료 후 선택한 전투, 대화 종료 또는 아이템 지급 실행</summary>
-public class NPCInteraction : MonoBehaviour
+public class NPCInteraction : MonoBehaviour, IWorldInteractable
 {
     // 기존 NPC의 전투 동작을 기본값 0으로 보존하는 대화 후 동작
     public enum InteractionType
@@ -92,12 +91,16 @@ public class NPCInteraction : MonoBehaviour
         {
             Debug.LogError("NPCInteraction: 씬의 공용 DialogManager를 연결하세요.", this);
             enabled = false;
+            return;
         }
+
+        WorldInteraction.Register(this);
     }
 
     // 활성 수명이 끝나면 자신이 시작한 대화만 취소
     private void OnDisable()
     {
+        WorldInteraction.Unregister(this);
         if (activeDialogManager != null)
         {
             activeDialogManager.CancelDialog(this);
@@ -106,14 +109,32 @@ public class NPCInteraction : MonoBehaviour
         CancelInteraction();
     }
 
-    // 플레이어가 가까이 있을 때 상호작용 입력을 확인한다
-    private void Update()
-    {
-        if (isInteracting || SceneFadeIn.IsTransitioning || dialogManager == null || !dialogManager.CanShowMessage || !isPlayerNearby || Keyboard.current == null || (PlayerMenuUI.BlocksWorldInput || (equipmentUI != null && equipmentUI.BlocksWorldInput)))
-            return;
+    // 공통 입력 선택에서 기존 NPC의 실행 가능 상태 제공
+    public bool CanInteract => !isInteracting && dialogManager != null && dialogManager.CanShowMessage &&
+        (equipmentUI == null || !equipmentUI.BlocksWorldInput);
+    public Vector2 InteractionPosition => transform.position;
 
-        if (Keyboard.current.fKey.wasPressedThisFrame)
-            StartInteraction();
+
+    // 기존 트리거 범위 유지
+    public bool IsInRange(Vector2 playerPosition)
+    {
+        // 기존 NPC 프리팹의 상호작용 범위 재사용
+        return isPlayerNearby;
+    }
+
+
+    // 공통 F키 입력에서 선택된 NPC의 기존 동작 실행
+    public void Interact()
+    {
+        // 직접 호출 시에도 기존 입력 제한 유지
+        if (!isActiveAndEnabled || !CanInteract || !isPlayerNearby || SceneFadeIn.IsTransitioning ||
+            PlayerMenuUI.BlocksWorldInput)
+        {
+            return;
+        }
+
+        // 전투와 보상 및 일반 대화의 기존 분기 재사용
+        StartInteraction();
     }
 
     // 동작 모드와 승리 직후 여부를 캡처하여 대화 및 보상 경로 선택

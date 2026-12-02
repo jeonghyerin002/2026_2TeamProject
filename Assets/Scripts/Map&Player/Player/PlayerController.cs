@@ -144,6 +144,9 @@ public class PlayerController : MonoBehaviour
         // 애니메이터 유무와 관계없이 물리 이동에 사용할 키보드 방향 갱신
         ReadKeyboardMovement();
 
+        // NPC와 사물 중 가까운 단일 대상에 F키 입력 전달
+        WorldInteraction.ProcessInput(this);
+
         if (!hasDirectionalAnimation || animator == null || !animator.isActiveAndEnabled)
         {
             return;
