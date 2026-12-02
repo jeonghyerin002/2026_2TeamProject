@@ -17,6 +17,10 @@ public class SceneSpawnManager : MonoBehaviour
     [Header("Spawn Points List")]
     [SerializeField] private SpawnPoint[] spawnPoints;
 
+    // 이 씬으로 패배 복귀할 플레이어의 회복 위치
+    [Tooltip("패배 복귀 시 배치할 이 씬의 위치 오브젝트\nBattle 씬의 Defeat Recovery Routes에서 이 씬을 목적지로 지정")]
+    [SerializeField] private Transform defeatRecoveryPoint;
+
     private Coroutine victoryDialogueRoutine; // 맵 진입 연출과 공용 UI 준비를 기다리는 승패 자동 대화
 
     // 전투 복귀 위치 또는 기존 Spawn ID 위치를 적용한다
@@ -43,7 +47,34 @@ public class SceneSpawnManager : MonoBehaviour
             SceneManager.GetActiveScene().name != BattleSession.ReturnScene)
             return false;
 
-        player.transform.position = BattleSession.ReturnPosition;
+        // 패배 복귀는 목적지 씬의 지정 오브젝트에 배치 후 최대 HP 회복
+        if (BattleSession.NeedsDefeatRecovery)
+        {
+            // 전투 전 이동 입력 제거 후 아래쪽 정지 자세로 리스폰 준비
+            player.SetMovementEnabled(false);
+            player.FaceDown();
+
+            if (defeatRecoveryPoint == null)
+            {
+                Debug.LogError("SceneSpawnManager: Defeat Recovery Point 미설정으로 SceneSpawnManager 위치에 복귀", this);
+            }
+
+            player.transform.position = defeatRecoveryPoint != null ? defeatRecoveryPoint.position : transform.position;
+
+            if (player.TryGetComponent<PlayerBattleData>(out var data))
+            {
+                data.RestoreFullHp();
+            }
+            else
+            {
+                Debug.LogError("SceneSpawnManager: 회복할 PlayerBattleData 누락", player);
+            }
+        }
+        else
+        {
+            player.transform.position = BattleSession.ReturnPosition;
+        }
+
         player.SetMovementEnabled(true);
 
         // 세션 초기화 전 이번 전투의 승패 대화 ID 확보 및 재진입 중복 출력 방지

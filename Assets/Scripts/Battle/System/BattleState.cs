@@ -64,6 +64,15 @@ public sealed class BattleState
     // 플레이어 투자 복사본을 포함한 전투 상태 생성
     public BattleState(CharacterData character, AetherData aether, WeaponData weapon, int level,
         IReadOnlyDictionary<int, int> initialPp, bool applyLevelGrowth, int[] statInvestments)
+        : this(character, aether, weapon, level, initialPp, applyLevelGrowth, statInvestments, null)
+    {
+        // 기존 호출의 최대 HP 초기화 유지
+    }
+
+
+    // 이전 전투의 남은 HP를 포함한 독립 전투 상태 생성
+    public BattleState(CharacterData character, AetherData aether, WeaponData weapon, int level,
+        IReadOnlyDictionary<int, int> initialPp, bool applyLevelGrowth, int[] statInvestments, int? initialHp)
     {
         // 원본 데이터와 이전 전투의 PP 스냅숏 보관
         this.initialPp = initialPp;
@@ -81,7 +90,8 @@ public sealed class BattleState
         statGrowth = growthCount * LevelProgression.StatPerLevel;
         MaxHp = Scale(Character.MaxHp + growthCount * LevelProgression.MaxHpPerLevel + this.statInvestments[(int)PlayerStat.MaxHp],
             Weapon != null ? Weapon.HealthMultiplier : 1f);
-        CurrentHp = MaxHp;
+        // 최초 진입은 최대 HP 사용 및 보관값의 새 최대 HP 범위 제한
+        CurrentHp = initialHp.HasValue ? Mathf.Clamp(initialHp.Value, 0, MaxHp) : MaxHp;
         RefreshSkills();
     }
 

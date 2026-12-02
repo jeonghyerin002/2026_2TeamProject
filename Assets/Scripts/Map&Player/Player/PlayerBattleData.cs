@@ -34,6 +34,11 @@ public sealed class PlayerBattleData : MonoBehaviour
     // 전투와 저장 파일 사이에 유지할 스킬 ID별 남은 PP
     private readonly Dictionary<int, int> remainingPp = new();
 
+    // 전투와 저장 파일 사이의 남은 HP 및 최초 최대 HP 적용 여부
+    private int? currentHp;
+    public int BattleMaxHp => BattleState.Scale(MaxHp, weapon != null ? weapon.HealthMultiplier : 1f);
+    public int CurrentHp => currentHp.HasValue ? Mathf.Clamp(currentHp.Value, 0, BattleMaxHp) : BattleMaxHp;
+
     // 전투 및 인벤토리 상태 조회
     public CharacterData Character => character;
     public AetherData EquippedAether
@@ -648,6 +653,9 @@ public sealed class PlayerBattleData : MonoBehaviour
         ownedWeapons = Array.ConvertAll(save.ownedWeaponIds, catalog.Weapon);
         weapon = catalog.Weapon(save.equippedWeaponId);
 
+        // HP 항목이 없는 구형 저장은 최대 HP로 복원
+        currentHp = save.hasCurrentHp ? Mathf.Clamp(save.currentHp, 0, BattleMaxHp) : null;
+
         // 이전 세션 PP 제거 및 PP 항목이 없는 구형 저장의 최대 횟수 초기화
         remainingPp.Clear();
 
@@ -668,7 +676,16 @@ public sealed class PlayerBattleData : MonoBehaviour
     }
 
 
-    // 전투 결과의 장착 에테르와 획득 경험치 반영
+    // 지정 회복 지점 도착 후 최대 HP 복원
+    public void RestoreFullHp()
+    {
+        // 현재 레벨과 장착 무기의 최대 HP로 회복 후 UI 통지
+        currentHp = BattleMaxHp;
+        StatsChanged?.Invoke();
+    }
+
+
+    // 전투 결과의 남은 HP와 장착 에테르 및 획득 경험치 반영
     public void ApplyBattleResult(BattleState state)
     {
         // 전투 결과가 없는 호출 제외
@@ -685,6 +702,9 @@ public sealed class PlayerBattleData : MonoBehaviour
         }
 
         RefreshActiveAether();
+
+        // 전투 종료 HP를 다음 전투와 저장 파일에 전달할 상태로 보관
+        currentHp = state.CurrentHp;
 
         // 교체해 사용한 모든 스킬의 남은 PP를 기존 보관 데이터에 병합
         foreach (var entry in state.CapturePp())

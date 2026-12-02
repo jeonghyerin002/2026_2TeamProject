@@ -36,6 +36,9 @@ public class BattleSystem : MonoBehaviour
     // 다음 전투에 적용할 플레이어의 보관 PP
     private Dictionary<int, int> playerPp;
 
+    // 다음 전투에 적용할 플레이어의 남은 HP
+    private int? playerHp;
+
     // 다음 전투에 적용할 누적 투자 복사본
     private int[] playerStatInvestments;
 
@@ -55,6 +58,7 @@ public class BattleSystem : MonoBehaviour
     {
         // 기존 호출 경로에서 이전 플레이어의 PP 전달 방지
         playerPp = null;
+        playerHp = null;
         playerStatInvestments = null;
         playerCharacter = character;
         playerAether = aether;
@@ -69,6 +73,14 @@ public class BattleSystem : MonoBehaviour
     {
         // 외부 데이터 변경과 분리한 전투 진입 스냅숏 생성
         playerPp = remainingPp != null ? new Dictionary<int, int>(remainingPp) : null;
+    }
+
+
+    // 다음 전투에 적용할 플레이어 HP 보관
+    public void SetPlayerHp(int remainingHp)
+    {
+        // 데이터 소유자의 현재 HP를 전투 진입 상태로 전달
+        playerHp = Mathf.Max(0, remainingHp);
     }
 
 
@@ -112,7 +124,7 @@ public class BattleSystem : MonoBehaviour
         }
 
         // 플레이어의 누적 레벨 성장을 적용하고 적의 원본 능력치 유지
-        playerState = new BattleState(playerCharacter, startAether, playerWeapon, playerLevel, playerPp, true, playerStatInvestments);
+        playerState = new BattleState(playerCharacter, startAether, playerWeapon, playerLevel, playerPp, true, playerStatInvestments, playerHp);
         enemyState = new BattleState(enemyCharacter, enemyAether, enemyWeapon, enemyLevel);
 
         fainted.Clear();

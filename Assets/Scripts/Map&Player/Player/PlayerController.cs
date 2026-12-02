@@ -191,6 +191,16 @@ public class PlayerController : MonoBehaviour
         animator.SetBool(IsMovingId, false);
     }
 
+
+    // 화면 아래쪽을 바라보는 정지 자세 적용
+    public void FaceDown()
+    {
+        // 기존 방향을 아래쪽으로 교체 후 공용 정지 애니메이션 갱신
+        animationDirection = Vector2.down;
+        ShowStandingPose();
+    }
+
+
     // 입력 수집 단계에서 선택된 단일 이동 방향 전달
     private Vector2 GetCardinalInput()
     {

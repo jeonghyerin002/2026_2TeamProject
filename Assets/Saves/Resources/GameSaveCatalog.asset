@@ -51,6 +51,8 @@ MonoBehaviour:
   - JinmuHouse
   - M_1
   - Level_Design
+  - PlayerHome
+  - Hospital
   npcIds:
   - Gaju
   - Jiisu

@@ -7,10 +7,32 @@ using UnityEngine.UI;
 [DisallowMultipleComponent]
 public sealed class BattleSceneController : MonoBehaviour
 {
+    /// <summary>
+    /// 전투 시작 씬과 패배 후 회복 목적지 씬의 연결
+    /// </summary>
+    [System.Serializable]
+    private struct DefeatRecoveryRoute
+    {
+        // 전투 시작 맵과 회복 목적지의 빌드 씬 이름
+        [SerializeField] private string sourceSceneName;
+        [SerializeField] private string recoverySceneName;
+
+        public string SourceSceneName => sourceSceneName;
+        public string RecoverySceneName => recoverySceneName;
+    }
+
+
     [SerializeField] private BattleSystem battleSystem;
     [SerializeField] private BattleFlow battleFlow;
     [SerializeField] private Image enemyImage; // NPC 전투 이미지를 표시하는 공통 대상
     [SerializeField, Min(0f)] private float returnDelay = 2f;
+
+    // 전투 시작 씬별 회복 목적지와 미등록 맵의 기본 목적지
+    [Tooltip("Source Scene Name: 전투 시작 씬\nRecovery Scene Name: 패배 후 이동할 씬\n출발 씬이 중복되면 위쪽의 유효한 항목 우선")]
+    [SerializeField] private DefeatRecoveryRoute[] defeatRecoveryRoutes = System.Array.Empty<DefeatRecoveryRoute>();
+    [InspectorName("Default Recovery Scene Name")]
+    [Tooltip("목록에 없는 출발 씬의 회복 목적지\n비워 두면 전투 전 맵 사용\n목적지 SceneSpawnManager의 Defeat Recovery Point 지정 필요")]
+    [SerializeField] private string defeatRecoverySceneName;
 
     private PlayerBattleData playerData;
     private Coroutine returnRoutine;
@@ -103,6 +125,8 @@ public sealed class BattleSceneController : MonoBehaviour
         battleSystem.SetPlayer(playerData.Character, playerData.EquippedAether, playerData.GetBattleAethers(), playerData.Weapon, playerData.Level);
         // 이전 전투와 저장 파일에서 보관한 PP를 새 전투에 전달
         battleSystem.SetPlayerPp(playerData.CapturePp());
+        // 이전 전투에서 남은 HP 전달
+        battleSystem.SetPlayerHp(playerData.CurrentHp);
         // 메뉴에서 확정한 영구 투자 내역 전달
         battleSystem.SetPlayerStatInvestments(playerData.CaptureStatInvestments());
         battleSystem.SetEnemy(enemy, enemy.Aether, enemy.Weapon, enemy.Level, enemy.RewardExp);
@@ -132,12 +156,48 @@ public sealed class BattleSceneController : MonoBehaviour
         }
         else if (winner == BattleSide.Enemy)
         {
-            // 보상과 승리 기록 없이 플레이어 패배 대화만 예약
+            // 보상과 승리 기록 없이 플레이어 패배 대화 예약
             BattleSession.RecordDefeat();
+        }
+
+        // 동시 기절도 회복 지점 복귀 대상으로 처리
+        if (battleSystem.PlayerState.IsDead)
+        {
+            // 복귀 씬 변경 전 전투 시작 맵에 대응하는 회복 목적지 조회
+            string recoveryScene = GetDefeatRecoveryScene(BattleSession.ReturnScene);
+
+            if (!Application.CanStreamedLevelBeLoaded(recoveryScene))
+            {
+                Debug.LogError($"BattleSceneController: 회복 씬 '{recoveryScene}'을 로드할 수 없어 전투 전 맵 사용", this);
+                recoveryScene = BattleSession.ReturnScene;
+            }
+
+            BattleSession.PrepareDefeatRecovery(recoveryScene);
         }
 
         resultHandled = true;
     }
+
+
+    // 전투 시작 씬에 대응하는 회복 목적지 또는 기본 복귀 씬 조회
+    private string GetDefeatRecoveryScene(string sourceSceneName)
+    {
+        // Inspector 목록의 첫 유효 일치 항목 선택 및 빈 항목 제외
+        if (defeatRecoveryRoutes != null)
+        {
+            foreach (DefeatRecoveryRoute route in defeatRecoveryRoutes)
+            {
+                if (route.SourceSceneName == sourceSceneName && !string.IsNullOrWhiteSpace(route.RecoverySceneName))
+                {
+                    return route.RecoverySceneName;
+                }
+            }
+        }
+
+        // 미등록 맵은 기존 기본 목적지 사용 및 미설정 시 출발 맵 유지
+        return string.IsNullOrWhiteSpace(defeatRecoverySceneName) ? sourceSceneName : defeatRecoverySceneName;
+    }
+
 
     // 최종 승패 문구 출력이 끝나면 맵 복귀를 시작한다
     private void OnPresentationEnded()

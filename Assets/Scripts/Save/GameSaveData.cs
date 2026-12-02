@@ -17,6 +17,10 @@ public sealed class GameSaveData
     public int level;
     public int experience;
 
+    // 남은 HP와 구형 저장 파일의 HP 미기록 구분
+    public bool hasCurrentHp;
+    public int currentHp;
+
     // MaxHp, Attack, SpecialAttack, Defense, SpecialDefense, Speed 순서의 누적 투자
     public int[] statInvestments;
     // 보유 순서, 빈 슬롯을 포함한 장착 순서와 현재 선택 에테르. 빈 항목은 0이다.

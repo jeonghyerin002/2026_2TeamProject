@@ -13,6 +13,9 @@ public static class BattleSession
     // 대사 ID가 없어도 승리 보상을 처리할 결과 상태
     public static bool HasVictory { get; private set; }
 
+    // 목적지 씬 도착 후 위치 지정 및 최대 HP 회복 예약
+    public static bool NeedsDefeatRecovery { get; private set; }
+
     private static int afterVictoryDialogueId; // 전투를 시작한 NPC에 설정된 승리 후 대화 ID
 
     // 플레이어 패배 시 복귀 맵에 전달할 대화 설정과 결과
@@ -34,6 +37,7 @@ public static class BattleSession
         DefeatDialogueId = 0;
         VictoryDialogueId = 0;
         HasVictory = false;
+        NeedsDefeatRecovery = false;
         IsActive = true;
         return true;
     }
@@ -60,6 +64,20 @@ public static class BattleSession
     }
 
 
+    // 기절한 플레이어의 복귀 씬을 회복 지점 씬으로 변경
+    public static void PrepareDefeatRecovery(string sceneName)
+    {
+        // 활성 전투의 유효한 복귀 씬만 변경
+        if (!IsActive || string.IsNullOrWhiteSpace(sceneName))
+        {
+            return;
+        }
+
+        ReturnScene = sceneName;
+        NeedsDefeatRecovery = true;
+    }
+
+
     // Domain Reload가 꺼져 있어도 새 실행의 전투 정보를 초기화함
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void Reset()
@@ -80,5 +98,6 @@ public static class BattleSession
         DefeatDialogueId = 0;
         VictoryDialogueId = 0;
         HasVictory = false;
+        NeedsDefeatRecovery = false;
     }
 }

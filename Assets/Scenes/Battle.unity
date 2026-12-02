@@ -900,6 +900,13 @@ MonoBehaviour:
   battleFlow: {fileID: 291165624}
   enemyImage: {fileID: 2145747927}
   returnDelay: 2
+  defeatRecoveryRoutes:
+  - sourceSceneName: Route_1
+    recoverySceneName: PlayerHome
+  - sourceSceneName: RoadOfMudo
+    recoverySceneName: Hospital
+  - sourceSceneName: M_1
+    recoverySceneName: Hospital
 --- !u!4 &392900688
 Transform:
   m_ObjectHideFlags: 0
