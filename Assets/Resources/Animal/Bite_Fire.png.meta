@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 4d4f89a1e1cdfb04391230e7d4af0239
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2066177028205940798
+    second: Bite_Fire_0
+  - first:
+      213: 1563465573162689452
+    second: Bite_Fire_1
+  - first:
+      213: 7332401505946531858
+    second: Bite_Fire_2
+  - first:
+      213: -4184725858438391261
+    second: Bite_Fire_3
+  - first:
+      213: -784119448466014994
+    second: Bite_Fire_4
+  - first:
+      213: 9052707366501695943
+    second: Bite_Fire_5
+  - first:
+      213: -8051893228169340720
+    second: Bite_Fire_6
+  - first:
+      213: 6655424242404151990
+    second: Bite_Fire_7
+  - first:
+      213: 8168265487610632679
+    second: Bite_Fire_8
+  - first:
+      213: -9134225416729142319
+    second: Bite_Fire_9
+  - first:
+      213: -7666989055639826979
+    second: Bite_Fire_10
+  - first:
+      213: -9143714843415209156
+    second: Bite_Fire_11
+  - first:
+      213: -5793119214242047641
+    second: Bite_Fire_12
+  - first:
+      213: -7987555384590626725
+    second: Bite_Fire_13
+  - first:
+      213: -3057951974759720454
+    second: Bite_Fire_14
+  - first:
+      213: 7222226789605150578
+    second: Bite_Fire_15
+  - first:
+      213: 7103784040082514312
+    second: Bite_Fire_16
+  - first:
+      213: -2872697422159276110
+    second: Bite_Fire_17
+  - first:
+      213: -3548390890830022017
+    second: Bite_Fire_18
+  - first:
+      213: -4494827036129596053
+    second: Bite_Fire_19
+  - first:
+      213: 828467717299630584
+    second: Bite_Fire_20
+  - first:
+      213: 8577682333475682871
+    second: Bite_Fire_21
+  - first:
+      213: -5935330859695231690
+    second: Bite_Fire_22
+  - first:
+      213: 5526614392096612486
+    second: Bite_Fire_23
+  - first:
+      213: 200560133305128464
+    second: Bite_Fire_24
+  - first:
+      213: 8741706485884728997
+    second: Bite_Fire_25
+  - first:
+      213: -6952004771057634907
+    second: Bite_Fire_26
+  - first:
+      213: 1538683927186118398
+    second: Bite_Fire_27
+  - first:
+      213: 4936284849575026236
+    second: Bite_Fire_28
+  - first:
+      213: 8117823261496690740
+    second: Bite_Fire_29
+  - first:
+      213: 1169181021711726042
+    second: Bite_Fire_30
+  - first:
+      213: -1285395484493118313
+    second: Bite_Fire_31
+  - first:
+      213: -2820205352293212993
+    second: Bite_Fire_32
+  - first:
+      213: -7487269638519918950
+    second: Bite_Fire_33
+  - first:
+      213: 4738489883510165243
+    second: Bite_Fire_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bite_Fire_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 32
+        width: 44
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3099416f098cac10800000000000000
+      internalID: 2066177028205940798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_1
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 28
+        width: 44
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca32aeab7ab82b510800000000000000
+      internalID: 1563465573162689452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_2
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 25
+        width: 48
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2187b78225ce1c560800000000000000
+      internalID: 7332401505946531858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_3
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 14
+        width: 53
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a536dd00edce5c0800000000000000
+      internalID: -4184725858438391261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_4
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 13
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec35bc148f3e15f0800000000000000
+      internalID: -784119448466014994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_5
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 29
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c145e3f26da1ad70800000000000000
+      internalID: 9052707366501695943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_6
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 32
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8d79d05cde14090800000000000000
+      internalID: -8051893228169340720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_7
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 34
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2d5062611dc5c50800000000000000
+      internalID: 6655424242404151990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_8
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e95d140f228b5170800000000000000
+      internalID: 8168265487610632679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_9
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 34
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbd381f066bc3180800000000000000
+      internalID: -9134225416729142319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_10
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 32
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dddc7c94312699590800000000000000
+      internalID: -7666989055639826979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_11
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 29
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b15ce9bcffa1180800000000000000
+      internalID: -9143714843415209156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_12
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 30
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769dc9594c4ba9fa0800000000000000
+      internalID: -5793119214242047641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_13
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 32
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5097b592b0862190800000000000000
+      internalID: -7987555384590626725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_14
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 32
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af91e3471e8ff85d0800000000000000
+      internalID: -3057951974759720454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_15
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 30
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f89b900018a3460800000000000000
+      internalID: 7222226789605150578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_16
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 24
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881253e62f5b59260800000000000000
+      internalID: 7103784040082514312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_17
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 24
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7140d2ae02228d0800000000000000
+      internalID: -2872697422159276110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_18
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 3
+        width: 52
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a38d3f84591cec0800000000000000
+      internalID: -3548390890830022017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_19
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 8
+        width: 54
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d6ca010aa2f91c0800000000000000
+      internalID: -4494827036129596053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_20
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 11
+        width: 56
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1f58ddffe4f7b00800000000000000
+      internalID: 828467717299630584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_21
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 12
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a36f2c2ac0a0770800000000000000
+      internalID: 8577682333475682871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_22
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 18
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63da373a70871ada0800000000000000
+      internalID: -5935330859695231690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_23
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680ea73228a72bc40800000000000000
+      internalID: 5526614392096612486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_24
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 14
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016d1cde06888c200800000000000000
+      internalID: 200560133305128464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_25
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 13
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a633edbbb7c05970800000000000000
+      internalID: 8741706485884728997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_26
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 14
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1f9487e74858f90800000000000000
+      internalID: -6952004771057634907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_27
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6188521e08a5510800000000000000
+      internalID: 1538683927186118398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_28
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 12
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3edf09cae4318440800000000000000
+      internalID: 4936284849575026236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_29
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 18
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438c9ea0f3d48a070800000000000000
+      internalID: 8117823261496690740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_30
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 13
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad57145d1f3c93010800000000000000
+      internalID: 1169181021711726042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_31
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79485eefd9b592ee0800000000000000
+      internalID: -1285395484493118313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_32
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc58e69c2e9cd8d0800000000000000
+      internalID: -2820205352293212993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_33
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 18
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ee37adeefd71890800000000000000
+      internalID: -7487269638519918950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Fire_34
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 13
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfec766817f72c140800000000000000
+      internalID: 4738489883510165243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bite_Fire_0: 2066177028205940798
+      Bite_Fire_1: 1563465573162689452
+      Bite_Fire_10: -7666989055639826979
+      Bite_Fire_11: -9143714843415209156
+      Bite_Fire_12: -5793119214242047641
+      Bite_Fire_13: -7987555384590626725
+      Bite_Fire_14: -3057951974759720454
+      Bite_Fire_15: 7222226789605150578
+      Bite_Fire_16: 7103784040082514312
+      Bite_Fire_17: -2872697422159276110
+      Bite_Fire_18: -3548390890830022017
+      Bite_Fire_19: -4494827036129596053
+      Bite_Fire_2: 7332401505946531858
+      Bite_Fire_20: 828467717299630584
+      Bite_Fire_21: 8577682333475682871
+      Bite_Fire_22: -5935330859695231690
+      Bite_Fire_23: 5526614392096612486
+      Bite_Fire_24: 200560133305128464
+      Bite_Fire_25: 8741706485884728997
+      Bite_Fire_26: -6952004771057634907
+      Bite_Fire_27: 1538683927186118398
+      Bite_Fire_28: 4936284849575026236
+      Bite_Fire_29: 8117823261496690740
+      Bite_Fire_3: -4184725858438391261
+      Bite_Fire_30: 1169181021711726042
+      Bite_Fire_31: -1285395484493118313
+      Bite_Fire_32: -2820205352293212993
+      Bite_Fire_33: -7487269638519918950
+      Bite_Fire_34: 4738489883510165243
+      Bite_Fire_4: -784119448466014994
+      Bite_Fire_5: 9052707366501695943
+      Bite_Fire_6: -8051893228169340720
+      Bite_Fire_7: 6655424242404151990
+      Bite_Fire_8: 8168265487610632679
+      Bite_Fire_9: -9134225416729142319
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

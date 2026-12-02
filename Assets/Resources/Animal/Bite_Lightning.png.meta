@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 1c596ddee732e9b4e845c392167eb694
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4103746873535095926
+    second: Bite_Lightning_0
+  - first:
+      213: 3963288304783730639
+    second: Bite_Lightning_1
+  - first:
+      213: -784897879724630882
+    second: Bite_Lightning_2
+  - first:
+      213: 4129544920436436848
+    second: Bite_Lightning_3
+  - first:
+      213: 6267665341828730284
+    second: Bite_Lightning_4
+  - first:
+      213: -7938617861621752016
+    second: Bite_Lightning_5
+  - first:
+      213: 1052472753107332915
+    second: Bite_Lightning_6
+  - first:
+      213: 2921788788045765479
+    second: Bite_Lightning_7
+  - first:
+      213: 3700427638383279338
+    second: Bite_Lightning_8
+  - first:
+      213: -6412565101011077056
+    second: Bite_Lightning_9
+  - first:
+      213: 6704892818919470605
+    second: Bite_Lightning_10
+  - first:
+      213: -7931296563116882072
+    second: Bite_Lightning_11
+  - first:
+      213: -2261822262314971653
+    second: Bite_Lightning_12
+  - first:
+      213: 9196437446460900064
+    second: Bite_Lightning_13
+  - first:
+      213: 8998794780066804503
+    second: Bite_Lightning_14
+  - first:
+      213: -6410220810009551533
+    second: Bite_Lightning_15
+  - first:
+      213: -8399916006823188881
+    second: Bite_Lightning_16
+  - first:
+      213: -7757932123626644589
+    second: Bite_Lightning_17
+  - first:
+      213: 3691477880008620556
+    second: Bite_Lightning_18
+  - first:
+      213: 1774856113366997167
+    second: Bite_Lightning_19
+  - first:
+      213: 2700561148282265073
+    second: Bite_Lightning_20
+  - first:
+      213: 8032809820103169831
+    second: Bite_Lightning_21
+  - first:
+      213: -2983640229387098582
+    second: Bite_Lightning_22
+  - first:
+      213: 3609563243217828060
+    second: Bite_Lightning_23
+  - first:
+      213: 2212543902810661603
+    second: Bite_Lightning_24
+  - first:
+      213: -8185286408000889017
+    second: Bite_Lightning_25
+  - first:
+      213: -7413290594996944129
+    second: Bite_Lightning_26
+  - first:
+      213: -3009112702294094324
+    second: Bite_Lightning_27
+  - first:
+      213: 3710682923076680704
+    second: Bite_Lightning_28
+  - first:
+      213: 628946545794428262
+    second: Bite_Lightning_29
+  - first:
+      213: 3752242449726481014
+    second: Bite_Lightning_30
+  - first:
+      213: -2938384629669292590
+    second: Bite_Lightning_31
+  - first:
+      213: 2699470099139311988
+    second: Bite_Lightning_32
+  - first:
+      213: 8751069157128433799
+    second: Bite_Lightning_33
+  - first:
+      213: -7787708404584745798
+    second: Bite_Lightning_34
+  - first:
+      213: 7161670709741550046
+    second: Bite_Lightning_35
+  - first:
+      213: -2334379138432262775
+    second: Bite_Lightning_36
+  - first:
+      213: -2669034543931788069
+    second: Bite_Lightning_37
+  - first:
+      213: 4286350213965265698
+    second: Bite_Lightning_38
+  - first:
+      213: -1451285670257991200
+    second: Bite_Lightning_39
+  - first:
+      213: -1535243296793904097
+    second: Bite_Lightning_40
+  - first:
+      213: -5678197768654223280
+    second: Bite_Lightning_41
+  - first:
+      213: -7724112294913935320
+    second: Bite_Lightning_42
+  - first:
+      213: 1176047429177356781
+    second: Bite_Lightning_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bite_Lightning_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 35
+        width: 48
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674ed25f90073f830800000000000000
+      internalID: 4103746873535095926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_1
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 31
+        width: 48
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7281df6bd600730800000000000000
+      internalID: 3963288304783730639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_2
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 28
+        width: 52
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c5e06798b7b15f0800000000000000
+      internalID: -784897879724630882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_3
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 14
+        width: 63
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07fe1a2d9371f4930800000000000000
+      internalID: 4129544920436436848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_4
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 13
+        width: 68
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad8abebb683bf650800000000000000
+      internalID: 6267665341828730284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_5
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 34
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03fd67e8d1d54d190800000000000000
+      internalID: -7938617861621752016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_6
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 28
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f6db884622b9e00800000000000000
+      internalID: 1052472753107332915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_7
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 31
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bdf242c674c8820800000000000000
+      internalID: 2921788788045765479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_8
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 33
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec7fd6d45f8a5330800000000000000
+      internalID: 3700427638383279338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_9
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 32
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048fa2f040ef107a0800000000000000
+      internalID: -6412565101011077056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_10
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 33
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0633c8ae709c0d50800000000000000
+      internalID: 6704892818919470605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_11
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 31
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86744233ccf5ee190800000000000000
+      internalID: -7931296563116882072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_12
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 28
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd45a5d2a46c90e0800000000000000
+      internalID: -2261822262314971653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_13
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 34
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2076bf12f40af70800000000000000
+      internalID: 9196437446460900064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_14
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7137580cc2422ec70800000000000000
+      internalID: 8998794780066804503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_15
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 29
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d5097d2225a07a0800000000000000
+      internalID: -6410220810009551533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_16
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 31
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66af2e75e08d6b80800000000000000
+      internalID: -8399916006823188881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_17
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 31
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b54ab36d9465490800000000000000
+      internalID: -7757932123626644589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_18
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 29
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a3026d293ca3330800000000000000
+      internalID: 3691477880008620556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_19
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa89ba44b3e81a810800000000000000
+      internalID: 1774856113366997167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_20
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 14
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdd5916e025a7520800000000000000
+      internalID: 2700561148282265073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_21
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 14
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727d483c8f54a7f60800000000000000
+      internalID: 8032809820103169831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_22
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 11
+        width: 52
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2621d5f40bf796d0800000000000000
+      internalID: -2983640229387098582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_23
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 17
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd83e4a35aeb71230800000000000000
+      internalID: 3609563243217828060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_24
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 14
+        width: 42
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e26cf005f884be10800000000000000
+      internalID: 2212543902810661603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_25
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 17
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f16422165086e80800000000000000
+      internalID: -8185286408000889017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_26
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 13
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2867c2b73be1990800000000000000
+      internalID: -7413290594996944129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_27
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 17
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e05a2b0fb7d36d0800000000000000
+      internalID: -3009112702294094324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_28
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cf710657efe7330800000000000000
+      internalID: 3710682923076680704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_29
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 12
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d29c41d877ab800800000000000000
+      internalID: 628946545794428262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_30
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672a617b0a4a21430800000000000000
+      internalID: 3752242449726481014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_31
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 17
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5181f5fb2c837d0800000000000000
+      internalID: -2938384629669292590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_32
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 13
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479bcf4b0c1767520800000000000000
+      internalID: 2699470099139311988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_33
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7807483880b027970800000000000000
+      internalID: 8751069157128433799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_34
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4f66297708ce390800000000000000
+      internalID: -7787708404584745798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_35
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9f67cf09d536360800000000000000
+      internalID: 7161670709741550046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_36
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d99aaaa8e9a9fd0800000000000000
+      internalID: -2334379138432262775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_37
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 21
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4f2b3393fa5fad0800000000000000
+      internalID: -2669034543931788069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_38
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 21
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bb15e3fcc2c7b30800000000000000
+      internalID: 4286350213965265698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_39
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 6
+        width: 42
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e168a44f5ffbdbe0800000000000000
+      internalID: -1451285670257991200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_40
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 13
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cbcca0b58b1bae0800000000000000
+      internalID: -1535243296793904097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_41
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 13
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05803fab63df231b0800000000000000
+      internalID: -5678197768654223280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_42
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 9
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8287d68bac07ec490800000000000000
+      internalID: -7724112294913935320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bite_Lightning_43
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 9
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1b027e7e8225010800000000000000
+      internalID: 1176047429177356781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bite_Lightning_0: 4103746873535095926
+      Bite_Lightning_1: 3963288304783730639
+      Bite_Lightning_10: 6704892818919470605
+      Bite_Lightning_11: -7931296563116882072
+      Bite_Lightning_12: -2261822262314971653
+      Bite_Lightning_13: 9196437446460900064
+      Bite_Lightning_14: 8998794780066804503
+      Bite_Lightning_15: -6410220810009551533
+      Bite_Lightning_16: -8399916006823188881
+      Bite_Lightning_17: -7757932123626644589
+      Bite_Lightning_18: 3691477880008620556
+      Bite_Lightning_19: 1774856113366997167
+      Bite_Lightning_2: -784897879724630882
+      Bite_Lightning_20: 2700561148282265073
+      Bite_Lightning_21: 8032809820103169831
+      Bite_Lightning_22: -2983640229387098582
+      Bite_Lightning_23: 3609563243217828060
+      Bite_Lightning_24: 2212543902810661603
+      Bite_Lightning_25: -8185286408000889017
+      Bite_Lightning_26: -7413290594996944129
+      Bite_Lightning_27: -3009112702294094324
+      Bite_Lightning_28: 3710682923076680704
+      Bite_Lightning_29: 628946545794428262
+      Bite_Lightning_3: 4129544920436436848
+      Bite_Lightning_30: 3752242449726481014
+      Bite_Lightning_31: -2938384629669292590
+      Bite_Lightning_32: 2699470099139311988
+      Bite_Lightning_33: 8751069157128433799
+      Bite_Lightning_34: -7787708404584745798
+      Bite_Lightning_35: 7161670709741550046
+      Bite_Lightning_36: -2334379138432262775
+      Bite_Lightning_37: -2669034543931788069
+      Bite_Lightning_38: 4286350213965265698
+      Bite_Lightning_39: -1451285670257991200
+      Bite_Lightning_4: 6267665341828730284
+      Bite_Lightning_40: -1535243296793904097
+      Bite_Lightning_41: -5678197768654223280
+      Bite_Lightning_42: -7724112294913935320
+      Bite_Lightning_43: 1176047429177356781
+      Bite_Lightning_5: -7938617861621752016
+      Bite_Lightning_6: 1052472753107332915
+      Bite_Lightning_7: 2921788788045765479
+      Bite_Lightning_8: 3700427638383279338
+      Bite_Lightning_9: -6412565101011077056
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
