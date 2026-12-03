@@ -208,13 +208,16 @@ public sealed class BattleSceneController : MonoBehaviour
         returnRoutine = StartCoroutine(ReturnToMap());
     }
 
-    // 지정한 시간 후 원래 맵으로 돌아간다
+    // 결과 표시 후 패배 대화 맵 또는 최종 복귀 맵으로 이동
     private IEnumerator ReturnToMap()
     {
         if (returnDelay > 0f)
             yield return new WaitForSeconds(returnDelay);
 
-        string scene = BattleSession.ReturnScene;
+        // 패배 대화가 있으면 회복보다 원래 NPC 맵의 대화 우선
+        string scene = string.IsNullOrEmpty(BattleSession.DefeatDialogueScene)
+            ? BattleSession.ReturnScene
+            : BattleSession.DefeatDialogueScene;
         if (string.IsNullOrEmpty(scene))
         {
             Debug.LogError("BattleSceneController: 복귀할 Scene이 없습니다.");

@@ -47,12 +47,12 @@ MonoBehaviour:
   - Shrine
   - Route_1
   - BrownCity
+  - Hospital
   - RoadOfMudo
   - JinmuHouse
   - M_1
   - Level_Design
   - PlayerHome
-  - Hospital
   npcIds:
   - Gaju
   - Jiisu

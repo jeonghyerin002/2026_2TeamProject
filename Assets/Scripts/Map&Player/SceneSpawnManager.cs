@@ -22,6 +22,8 @@ public class SceneSpawnManager : MonoBehaviour
     [SerializeField] private Transform defeatRecoveryPoint;
 
     private Coroutine victoryDialogueRoutine; // 맵 진입 연출과 공용 UI 준비를 기다리는 승패 자동 대화
+    // 리스폰 전 패배 대화의 소유권 및 비활성화 시 취소 대상
+    private DialogManager defeatDialogManager;
 
     // 전투 복귀 위치 또는 기존 Spawn ID 위치를 적용한다
     private void Start()
@@ -43,6 +45,17 @@ public class SceneSpawnManager : MonoBehaviour
     // Battle에서 돌아온 경우 이전 맵 위치를 복원한다
     private bool TryRestoreBattlePosition(PlayerController player)
     {
+        // 원래 NPC 맵에서 대화가 끝날 때까지 위치와 HP 회복 보류
+        if (BattleSession.IsActive && BattleSession.NeedsDefeatRecovery &&
+            SceneManager.GetActiveScene().name == BattleSession.DefeatDialogueScene)
+        {
+            player.SetMovementEnabled(false);
+            player.transform.position = BattleSession.ReturnPosition;
+            nextSpawnID = null;
+            victoryDialogueRoutine = StartCoroutine(ShowDefeatDialogueBeforeRecovery());
+            return true;
+        }
+
         if (!BattleSession.IsActive ||
             SceneManager.GetActiveScene().name != BattleSession.ReturnScene)
             return false;
@@ -96,6 +109,77 @@ public class SceneSpawnManager : MonoBehaviour
         }
 
         return true;
+    }
+
+
+    // 원래 NPC 맵에서 소유한 패배 대화의 정상 종료 후 회복 씬 요청
+    private IEnumerator ShowDefeatDialogueBeforeRecovery()
+    {
+        // 맵 초기화와 진입 연출 완료 후 기존 공용 대화 UI 조회
+        yield return null;
+        defeatDialogManager = FindFirstObjectByType<DialogManager>();
+
+        if (defeatDialogManager == null)
+        {
+            Debug.LogError("SceneSpawnManager: 패배 대화 UI 누락으로 대화 없이 회복 진행", this);
+        }
+        else
+        {
+            while (defeatDialogManager != null &&
+                (SceneFadeIn.IsTransitioning || !defeatDialogManager.CanShowMessage))
+            {
+                if (!defeatDialogManager.isActiveAndEnabled)
+                {
+                    Debug.LogError("SceneSpawnManager: 패배 대화 UI 비활성화로 회복 진행", this);
+                    break;
+                }
+
+                yield return null;
+            }
+
+            // 다른 대화 종료와 구분되는 요청별 콜백으로 정상 완료 확인
+            bool ended = false;
+            bool completed = false;
+            if (defeatDialogManager != null &&
+                defeatDialogManager.TryStartDialog(BattleSession.DefeatDialogueId, this, result =>
+                {
+                    completed = result;
+                    ended = true;
+                }))
+            {
+                while (!ended)
+                {
+                    yield return null;
+                }
+
+                if (!completed)
+                {
+                    // 취소된 대화는 정상 종료로 취급하지 않고 회복 전환 중단
+                    Debug.LogWarning("SceneSpawnManager: 패배 대화 취소로 리스폰 보류", this);
+                    victoryDialogueRoutine = null;
+                    yield break;
+                }
+            }
+            else
+            {
+                Debug.LogError("SceneSpawnManager: 패배 대화 ID 또는 UI 설정 오류로 대화 없이 회복 진행", this);
+            }
+        }
+
+        // 완료한 대화를 소비한 뒤 기존 회복 위치와 HP 복원 경로 사용
+        defeatDialogManager = null;
+        BattleSession.CompleteDefeatDialogue();
+        while (SceneFadeIn.IsTransitioning)
+        {
+            yield return null;
+        }
+
+        if (!SceneFadeIn.LoadScene(BattleSession.ReturnScene))
+        {
+            Debug.LogError("SceneSpawnManager: 패배 후 회복 씬 이동 실패", this);
+        }
+
+        victoryDialogueRoutine = null;
     }
 
     // 모든 Start와 맵 진입 연출이 끝나면 승리한 NPC의 대사를 한 번 자동 시작한다.
@@ -165,6 +249,13 @@ public class SceneSpawnManager : MonoBehaviour
         if (victoryDialogueRoutine != null)
             StopCoroutine(victoryDialogueRoutine);
         victoryDialogueRoutine = null;
+
+        // 이 컴포넌트가 요청한 대화만 취소하고 다른 소유자의 대화 유지
+        if (defeatDialogManager != null)
+        {
+            defeatDialogManager.CancelDialog(this);
+            defeatDialogManager = null;
+        }
     }
 
     // 기존 Door 이동에서 전달받은 Spawn ID 위치를 적용한다

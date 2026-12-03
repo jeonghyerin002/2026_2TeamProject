@@ -21,6 +21,8 @@ public static class BattleSession
     // 플레이어 패배 시 복귀 맵에 전달할 대화 설정과 결과
     private static int afterDefeatDialogueId;
     public static int DefeatDialogueId { get; private set; }
+    // 회복 전에 패배 대화를 표시할 원래 전투 맵
+    public static string DefeatDialogueScene { get; private set; }
 
     // NPC 전투와 복귀 정보를 등록한다
     public static bool Begin(string npcId, CharacterData enemy, string returnScene, Vector3 returnPosition, int victoryDialogueId = 0, int defeatDialogueId = 0)
@@ -35,6 +37,7 @@ public static class BattleSession
         afterVictoryDialogueId = victoryDialogueId;
         afterDefeatDialogueId = defeatDialogueId;
         DefeatDialogueId = 0;
+        DefeatDialogueScene = null;
         VictoryDialogueId = 0;
         HasVictory = false;
         NeedsDefeatRecovery = false;
@@ -73,8 +76,19 @@ public static class BattleSession
             return;
         }
 
+        // 회복 목적지로 변경하기 전 패배 대화의 출발 맵 보관
+        DefeatDialogueScene = DefeatDialogueId > 0 ? ReturnScene : null;
         ReturnScene = sceneName;
         NeedsDefeatRecovery = true;
+    }
+
+
+    // 회복 씬에서 같은 패배 대화를 재생하지 않도록 완료 기록 정리
+    public static void CompleteDefeatDialogue()
+    {
+        // 회복 예약과 목적지는 유지하고 소비한 대화만 제거
+        DefeatDialogueId = 0;
+        DefeatDialogueScene = null;
     }
 
 
@@ -96,6 +110,7 @@ public static class BattleSession
         afterVictoryDialogueId = 0;
         afterDefeatDialogueId = 0;
         DefeatDialogueId = 0;
+        DefeatDialogueScene = null;
         VictoryDialogueId = 0;
         HasVictory = false;
         NeedsDefeatRecovery = false;
