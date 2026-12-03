@@ -74,4 +74,4 @@ MonoBehaviour:
   - cutscene:GlobalObjectId_V1-2-d632566e33d8f2e42a3678e3873d8267-1559438457-0
   - cutscene:GlobalObjectId_V1-2-d632566e33d8f2e42a3678e3873d8267-1574603984-0
   actorDefinitions: []
-  playerPrefab: {fileID: 3376243757928980639, guid: 64f3e68f8cff9c440a7a0dfafd10e3e3, type: 3}
+  playerPrefab: {fileID: 1311927284388355133, guid: 48c6521a53aa920488cdad3e25dd7fad, type: 3}

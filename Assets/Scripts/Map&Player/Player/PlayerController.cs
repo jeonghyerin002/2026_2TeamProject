@@ -359,23 +359,40 @@ public class PlayerController : MonoBehaviour
     }
 
 
-    // 불러오기 시 좌표와 방향을 복원하고 이전 이동 입력을 지운다.
+    // 저장 좌표와 방향 복원 및 이전 세션의 이동 입력 초기화
     public void RestoreSaveTransform(Vector3 position, bool facingRight)
     {
+        // 저장 좌표 적용 전 이전 이동 입력 정지
         SetMovementEnabled(false);
         transform.position = position;
         rb.position = position;
+
         if (isFacingRight != facingRight)
         {
             Flip();
         }
+
+        // 기존 Player 파괴로 꺼진 이동 맵 복구 및 현재 입력 자산의 액션 재참조
+        if (TryGetComponent<PlayerInput>(out var playerInput) && playerInput.actions != null)
+        {
+            moveAction = playerInput.actions.FindAction("Player/Move", false);
+
+            if (moveAction != null)
+            {
+                playerInput.SwitchCurrentActionMap(moveAction.actionMap.name);
+                moveAction.actionMap.Enable();
+            }
+        }
+
         SetMovementEnabled(true);
-        // 메뉴 복귀 시 꺼졌을 수 있는 플레이어 카메라의 리스너를 복구한다.
+
+        // 메뉴 복귀 시 비활성화된 플레이어 카메라 리스너 복구
         foreach (var listener in GetComponentsInChildren<AudioListener>(true))
         {
             listener.enabled = true;
         }
     }
+
 
     // 좌우 입력 방향에 맞게 캐릭터 이미지를 뒤집는다
     private void HandleSpriteDirection()
