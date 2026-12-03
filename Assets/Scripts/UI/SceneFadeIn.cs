@@ -56,24 +56,27 @@ public sealed class SceneFadeIn : MonoBehaviour
     {
         if (player == null || opponent == null || opponent.BattlePortrait == null || template == null)
         {
-            return LoadScene(sceneName);
+            return TryLoadScene(sceneName, null, null, null, null, 0f,
+                transitionStarted: BgmManager.PlayBattleIntroMusic);
         }
 
         if (!template.IsConfigured)
         {
             Debug.LogWarning("Battle Intro의 패널, 이름 및 초상화 참조를 확인하세요.", template);
-            return LoadScene(sceneName);
+            return TryLoadScene(sceneName, null, null, null, null, 0f,
+                transitionStarted: BgmManager.PlayBattleIntroMusic);
         }
 
         // 공통 암전 캔버스에서 Player 프리팹의 레이아웃 사용
-        return TryLoadScene(sceneName, null, null, null, null, 0f, template, player, opponent);
+        return TryLoadScene(sceneName, null, null, null, null, 0f, template, player, opponent,
+            BgmManager.PlayBattleIntroMusic);
     }
 
 
     // 공통 로더가 출발 연출부터 씬 진입까지 전환 소유권 유지
     private static bool TryLoadScene(string sceneName, System.Action beforeLoad, System.Action afterLoad,
         string transitionText, TMP_FontAsset transitionFont, float textDuration, BattleIntroView template = null,
-        CharacterData player = null, CharacterData opponent = null)
+        CharacterData player = null, CharacterData opponent = null, System.Action transitionStarted = null)
     {
         if (instance == null || !instance.isActiveAndEnabled || IsTransitioning)
         {
@@ -100,6 +103,8 @@ public sealed class SceneFadeIn : MonoBehaviour
             instance.battleIntro.Bind(player, opponent);
         }
 
+        // 수락한 전투 전환만 첫 연출 프레임 전에 음악 시작
+        transitionStarted?.Invoke();
         instance.fadeRoutine = instance.StartCoroutine(instance.Transition(sceneName, beforeLoad, afterLoad, transitionText, transitionFont, textDuration));
         return true;
     }
