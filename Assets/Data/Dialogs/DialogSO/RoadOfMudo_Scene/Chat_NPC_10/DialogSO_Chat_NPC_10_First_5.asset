@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac83b93b914cfdf47a7e63fc5de6772a, type: 3}
+  m_Name: DialogSO_Chat_NPC_10_First_5
+  m_EditorClassIdentifier: Assembly-CSharp::DialogSO
+  id: 239
+  characterName: ""
+  text: "검이든 주먹이든, 직접 써 봐야 자기 손에 맞는 걸 알 수 있지"
+  nextId: 0
+  portrait: {fileID: 0}
+  choices: []

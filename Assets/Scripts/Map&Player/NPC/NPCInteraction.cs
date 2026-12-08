@@ -73,8 +73,6 @@ public class NPCInteraction : MonoBehaviour, IWorldInteractable
     private bool battlePending;
     // 이번 대화를 정상 완료한 뒤 아이템 지급을 시도할지 나타내는 상태
     private bool rewardPending;
-    // 현재 NPC 인스턴스의 대화 완료 기록
-    private bool hasCompletedDialogueOnly;
     // 대화 도중 Inspector 설정이 바뀌어도 시작 시 선택한 동작으로 완료
     private InteractionType pendingInteractionType;
 
@@ -174,8 +172,8 @@ public class NPCInteraction : MonoBehaviour, IWorldInteractable
 
         if (pendingInteractionType == InteractionType.DialogueOnly)
         {
-            // 정상 완료 이후에만 재대화 선택
-            dialogId = hasCompletedDialogueOnly && dialogueOnlyRepeatId > 0
+            // 씬 이동 전 정상 완료한 NPC ID의 기록으로 재대화 선택
+            dialogId = WorldSaveProgress.HasCompletedNpcDialogue(npcId) && dialogueOnlyRepeatId > 0
                 ? dialogueOnlyRepeatId
                 : (dialogueOnlyId > 0 ? dialogueOnlyId : beforeBattleDialogueId);
         }
@@ -242,7 +240,7 @@ public class NPCInteraction : MonoBehaviour, IWorldInteractable
         // 취소되지 않은 일반 대화의 완료 기록
         if (pendingInteractionType == InteractionType.DialogueOnly)
         {
-            hasCompletedDialogueOnly = true;
+            WorldSaveProgress.CompleteNpcDialogue(npcId);
         }
 
         // 인벤토리 변경 알림의 재진입 전에 이전 상호작용 상태 해제

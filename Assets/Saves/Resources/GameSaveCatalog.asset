@@ -22,6 +22,10 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 2cf0601287f34d14e94f0178b3ab1bd8, type: 2}
   - {fileID: 11400000, guid: d94229a369824574f98f8fd26dd559c1, type: 2}
   - {fileID: 11400000, guid: fe7ac56608e37ba4487b70ef6a32b4f9, type: 2}
+  - {fileID: 11400000, guid: d9288777f777d3540b5086733605c576, type: 2}
+  - {fileID: 11400000, guid: 10f44b1dea5654746a626a088b53a093, type: 2}
+  - {fileID: 11400000, guid: 7efa300b765216440a5a1f3fdf403821, type: 2}
+  - {fileID: 11400000, guid: dff23dc23ea06ea4da5fc771e831ae53, type: 2}
   aethers:
   - {fileID: 11400000, guid: 0a7db67a2fb1a0b45af62da78adbb354, type: 2}
   - {fileID: 11400000, guid: bf55df5b6609cd2449665ff6d6dbbd37, type: 2}
@@ -32,6 +36,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 55e43874bf28305459bedcc46af26ef2, type: 2}
   - {fileID: 11400000, guid: 131b7d41da7a9d049a1caa5ff5a48035, type: 2}
   - {fileID: 11400000, guid: a26547bd9188b504a8b64a1e6711c33c, type: 2}
+  - {fileID: 11400000, guid: 19416ecd129a027479bcc23a4c9678c1, type: 2}
+  - {fileID: 11400000, guid: eb74d6c2d8a919a4f9f1a1357d6e5ef6, type: 2}
   weapons:
   - {fileID: 11400000, guid: 11c1c7e2d7e406645b690d8eb5360b65, type: 2}
   - {fileID: 11400000, guid: aca0c30c65442bc468d737903670393a, type: 2}
@@ -40,6 +46,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 39f02431ef8182f4e9ee8dccb204d2bb, type: 2}
   - {fileID: 11400000, guid: 631e9959195d00449b4f9cfe27998fff, type: 2}
   - {fileID: 11400000, guid: c719c7236405f8e4b92a5b4107781fd8, type: 2}
+  - {fileID: 11400000, guid: 1cfbe86b7910dff4d8c14cf056658ee7, type: 2}
+  - {fileID: 11400000, guid: 11c7244c5c7053845a7d4c93cf1cac7e, type: 2}
   - {fileID: 11400000, guid: 15a695d9d7aafcf4bb91a1e0a62b01a2, type: 2}
   mapScenes:
   - Prologue
@@ -55,6 +63,7 @@ MonoBehaviour:
   - PlayerHome
   npcIds:
   - Chat_NPC_1
+  - Chat_NPC_10
   - Chat_NPC_2
   - Chat_NPC_3
   - Chat_NPC_4
@@ -62,6 +71,7 @@ MonoBehaviour:
   - Chat_NPC_6
   - Chat_NPC_7
   - Chat_NPC_8
+  - Chat_NPC_9
   - Gaju
   - Jiisu
   - Jinho

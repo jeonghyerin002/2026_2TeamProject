@@ -124,6 +124,7 @@ public static class GameSaveSystem
             equippedWeaponId = data.Weapon != null ? data.Weapon.ItemId : 0,
             skillPp = data.CapturePpSave(),
             defeatedNpcIds = NpcBattleProgress.CaptureSave(),
+            completedDialogueNpcIds = WorldSaveProgress.CompletedDialogueNpcIds,
             completedCutsceneIds = WorldSaveProgress.CompletedIds,
             worldActors = WorldSaveProgress.Actors
         };
@@ -250,6 +251,7 @@ public static class GameSaveSystem
             (equipped.Length == 0 ? save.activeAetherId != 0 : !equipped.Contains(save.activeAetherId)) ||
             (save.equippedWeaponId != 0 && !save.ownedWeaponIds.Contains(save.equippedWeaponId)) ||
             !ValidIds(save.defeatedNpcIds, assets.npcIds) || !ValidIds(save.completedCutsceneIds, assets.cutsceneIds) ||
+            (save.completedDialogueNpcIds != null && !ValidIds(save.completedDialogueNpcIds, assets.npcIds)) ||
             save.worldActors.Any(actor => actor == null || !Finite(actor.position) ||
                 !assets.actorDefinitions.Any(definition => definition.id == actor.id && definition.sceneName == actor.sceneName)) ||
             save.worldActors.Select(actor => actor.id).Distinct().Count() != save.worldActors.Length)
@@ -305,6 +307,8 @@ public static class GameSaveSystem
 
             NpcBattleProgress.RestoreSave(save.defeatedNpcIds);
             WorldSaveProgress.Restore(save.completedCutsceneIds, save.worldActors);
+            // 씬 로드 전에 복원하여 재생성된 NPC의 첫 상호작용에 반영
+            WorldSaveProgress.RestoreNpcDialogues(save.completedDialogueNpcIds);
         }))
         {
             message = "Scene 전환을 시작할 수 없습니다. 씬 등록과 전환 상태를 확인하세요.";

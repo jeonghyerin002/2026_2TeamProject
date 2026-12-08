@@ -280,7 +280,7 @@ MonoBehaviour:
     \uC138\uC0C1\uC5D0\uC11C\n\uC790\uC2E0\uC758 \uAFC8\uC744 \uB05D\uAE4C\uC9C0
     \uC9C0\uCF1C \uB098\uAC00\uB294 \uC774\uC57C\uAE30\uAC00 \uC2DC\uC791\uB41C\uB2E4"
   messages: []
-  nextSceneName: PalletTown
+  nextSceneName: PlayerHome
   onCompleted:
     m_PersistentCalls:
       m_Calls: []

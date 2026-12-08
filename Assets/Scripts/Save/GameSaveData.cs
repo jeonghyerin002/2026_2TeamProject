@@ -36,6 +36,8 @@ public sealed class GameSaveData
 
     // NPC 승리, 일회성 컷신 완료와 컷신이 변경한 월드 대상 위치.
     public string[] defeatedNpcIds;
+    // 첫 대화를 정상 완료한 NPC ID와 구형 저장 파일의 기본 빈 목록
+    public string[] completedDialogueNpcIds = Array.Empty<string>();
     public string[] completedCutsceneIds;
     public SavedWorldActor[] worldActors;
 }
