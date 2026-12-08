@@ -16,6 +16,9 @@ public static class BattleSession
     // 목적지 씬 도착 후 위치 지정 및 최대 HP 회복 예약
     public static bool NeedsDefeatRecovery { get; private set; }
 
+    // 야생 전투의 NPC 기록 제외 여부
+    public static bool IsWild { get; private set; }
+
     private static int afterVictoryDialogueId; // 전투를 시작한 NPC에 설정된 승리 후 대화 ID
 
     // 플레이어 패배 시 복귀 맵에 전달할 대화 설정과 결과
@@ -30,6 +33,7 @@ public static class BattleSession
         if (string.IsNullOrEmpty(npcId) || enemy == null || !enemy.IsValid || string.IsNullOrEmpty(returnScene))
             return false;
 
+        IsWild = false;
         NpcId = npcId;
         Enemy = enemy;
         ReturnScene = returnScene;
@@ -44,6 +48,22 @@ public static class BattleSession
         IsActive = true;
         return true;
     }
+
+
+    // NPC 진행도와 분리된 야생 전투 세션 등록
+    public static bool BeginWild(CharacterData enemy, string returnScene, Vector3 returnPosition)
+    {
+        // 기존 검증과 복귀 데이터 초기화 경로 재사용
+        if (IsActive || !Begin("WildEncounter", enemy, returnScene, returnPosition))
+        {
+            return false;
+        }
+
+        IsWild = true;
+        NpcId = null;
+        return true;
+    }
+
 
     // 현재 전투의 플레이어 승리가 확정된 경우에만 자동 대화를 예약한다.
     public static void RecordVictory()
@@ -103,6 +123,7 @@ public static class BattleSession
     public static void Clear()
     {
         NpcId = null;
+        IsWild = false;
         Enemy = null;
         ReturnScene = null;
         ReturnPosition = default;

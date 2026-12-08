@@ -157,7 +157,12 @@ public sealed class BattleSceneController : MonoBehaviour
 
         if (winner == BattleSide.Player)
         {
-            NpcBattleProgress.MarkDefeated(BattleSession.NpcId);
+            // 야생 전투는 NPC의 일회성 승리 기록에서 제외
+            if (!BattleSession.IsWild)
+            {
+                NpcBattleProgress.MarkDefeated(BattleSession.NpcId);
+            }
+
             BattleSession.RecordVictory();
         }
         else if (winner == BattleSide.Enemy)

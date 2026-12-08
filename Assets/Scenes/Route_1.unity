@@ -5265,6 +5265,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7a03cfa44fd64cc388b888c799cbd440, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BushStepEffect
+  wildAnimals:
+  - characterData: {fileID: 11400000, guid: d9288777f777d3540b5086733605c576, type: 2}
+    weight: 1
+  - characterData: {fileID: 11400000, guid: 7efa300b765216440a5a1f3fdf403821, type: 2}
+    weight: 1
   footOffset: {x: 0, y: 0, z: 0}
   contactBelowPadding: 0.12
   pressedHeight: 0.35

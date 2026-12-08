@@ -1,12 +1,41 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
+using UnityEngine.Serialization;
 
 /// <summary>풀의 눕힘과 복원 및 플레이어 발과 풀 밑동의 높이에 따른 앞뒤 표시</summary>
 [RequireComponent(typeof(Tilemap), typeof(TilemapRenderer))]
 [DisallowMultipleComponent]
 public sealed class BushStepEffect : MonoBehaviour
 {
+    /// <summary>야생 동물 원본과 상대 선택 가중치</summary>
+    [System.Serializable]
+    private struct WildAnimal
+    {
+        // 출현 대상과 유효 목록 내 선택 비율
+        [SerializeField] private CharacterData characterData;
+        [InspectorName("출현 비율"), Tooltip("0이면 출현 제외, 다른 항목과의 상대 비율" )]
+        [SerializeField, Min(0f)] private float weight;
+
+        public CharacterData Character => characterData;
+        public float Weight => weight;
+    }
+
+    // 칸마다 고정 10% 조우 및 목록 내 동물별 상대 비율
+    private const float EncounterChance = 0.1f;
+    [Tooltip("유효한 CharacterData와 양수 가중치만 선택 대상\n예: 1과 3은 조우 시 각각 25%, 75%")]
+    [FormerlySerializedAs("wildMonsters")]
+    [InspectorName("Wild Animals")]
+    [SerializeField] private List<WildAnimal> wildAnimals = new List<WildAnimal>();
+
+    // 씬 진입 및 전투 복귀 직후 재조우 방지용 이전 좌표
+    private Vector3Int lastEncounterCell;
+    private bool hasEncounterCell;
+    private bool encounterStepPending;
+    private bool hasWarnedInvalidWildAnimals;
+    private PlayerBattleData encounterPlayerData;
+    private DialogManager encounterDialog;
+    private AetherEquipmentUI encounterEquipment;
     // 플레이어 발 위치 설정
     [SerializeField] private Vector3 footOffset = Vector3.zero;
 
@@ -82,8 +111,139 @@ public sealed class BushStepEffect : MonoBehaviour
         // 현재 밟은 칸 확인 후 눕힘 및 복원 진행
         TrackPlayerCell();
         UpdateBushes();
+        CheckWildEncounter();
     }
 
+
+    // 씬 초기화 후 공용 UI의 입력 제한 참조 보관
+    private void Start()
+    {
+        // 매 프레임 검색 없이 씬별 대화와 장비 UI 캐싱
+        encounterDialog = FindFirstObjectByType<DialogManager>();
+        encounterEquipment = FindFirstObjectByType<AetherEquipmentUI>(FindObjectsInactive.Include);
+    }
+
+
+    // 실제 타일 좌표가 바뀐 경우에만 야생 전투 판정
+    private void CheckWildEncounter()
+    {
+        // 교체된 플레이어의 현재 칸을 기준점으로 사용
+        if (player == null || !player.isActiveAndEnabled)
+        {
+            hasEncounterCell = false;
+            encounterStepPending = false;
+            return;
+        }
+
+        var cell = bushTilemap.WorldToCell(player.transform.TransformPoint(footOffset));
+        bool changed = hasEncounterCell && cell != lastEncounterCell;
+        lastEncounterCell = cell;
+        hasEncounterCell = true;
+        encounterStepPending |= changed;
+
+        // 이동 차단과 순간이동 중에도 기준점만 갱신하여 지연 조우 방지
+        if (!player.IsMovementEnabled ||
+            BattleSession.IsActive || SceneFadeIn.IsTransitioning || PlayerMenuUI.BlocksWorldInput ||
+            GameSaveSystem.IsBusy || Time.timeScale == 0f ||
+            (encounterDialog != null && encounterDialog.IsOpen) ||
+            (encounterEquipment != null && encounterEquipment.BlocksWorldInput))
+        {
+            encounterStepPending = false;
+            return;
+        }
+
+        // 타일 경계 이후 발이 실제 풀 밑동에 닿을 때 한 번만 판정
+        if (!encounterStepPending || !hasFootContact)
+        {
+            return;
+        }
+
+        encounterStepPending = false;
+
+        // 장비와 생존 조건 충족 후 칸당 10% 조우 판정
+        if (encounterPlayerData == null || encounterPlayerData.gameObject != player.gameObject)
+        {
+            encounterPlayerData = player.GetComponent<PlayerBattleData>();
+        }
+
+        if (encounterPlayerData == null || !encounterPlayerData.IsValid ||
+            encounterPlayerData.CurrentHp <= 0 || Random.value >= EncounterChance)
+        {
+            return;
+        }
+
+        // 빈 목록과 무효 데이터를 제외한 상대 가중치 추첨
+        if (wildAnimals == null)
+        {
+            return;
+        }
+
+        double total = 0;
+        foreach (var animal in wildAnimals)
+        {
+            if (IsSelectable(animal))
+            {
+                total += animal.Weight;
+            }
+        }
+
+        if (total <= 0)
+        {
+            // 설정 오류로 조우가 묵살되지 않도록 원인을 최초 한 번 안내
+            if (!hasWarnedInvalidWildAnimals)
+            {
+                Debug.LogWarning("BushStepEffect: Wild Animals에 유효한 CharacterData와 0보다 큰 출현 비율을 설정하세요", this);
+                hasWarnedInvalidWildAnimals = true;
+            }
+
+            return;
+        }
+
+        hasWarnedInvalidWildAnimals = false;
+
+        double roll = Random.value * total;
+        CharacterData enemy = null;
+        foreach (var animal in wildAnimals)
+        {
+            if (!IsSelectable(animal))
+            {
+                continue;
+            }
+
+            enemy = animal.Character;
+            roll -= animal.Weight;
+
+            if (roll < 0)
+            {
+                break;
+            }
+        }
+
+        // 기존 전투 연출과 복귀 흐름에 야생 세션 전달
+        if (!BattleSession.BeginWild(enemy, gameObject.scene.name, player.transform.position))
+        {
+            return;
+        }
+
+        player.SetMovementEnabled(false);
+
+        if (!SceneFadeIn.LoadBattleScene("Battle", encounterPlayerData.Character, enemy, player.GetBattleIntroTemplate()))
+        {
+            // 씬 전환 요청 거절 시 세션과 이동 상태 복구
+            Debug.LogWarning("BushStepEffect: Battle 씬 전환 실패, 활성 SceneFadeIn과 빌드 씬 등록 확인 필요", this);
+            BattleSession.Clear();
+            player.SetMovementEnabled(true);
+        }
+    }
+
+
+    // 비어 있거나 잘못된 전투 데이터와 비정상 가중치 제외
+    private static bool IsSelectable(WildAnimal animal)
+    {
+        // 원본 유효성 확인 후 유한한 양수 가중치만 허용
+        return animal.Character != null && animal.Character.IsValid &&
+            animal.Weight > 0f && !float.IsInfinity(animal.Weight);
+    }
 
     // 플레이어 발과 풀 밑동 영역의 접촉 여부를 매 프레임 확인
     private void TrackPlayerCell()
@@ -312,6 +472,8 @@ public sealed class BushStepEffect : MonoBehaviour
         }
 
         bushes.Clear();
+        hasEncounterCell = false;
+        encounterStepPending = false;
 
         hasFootContact = false;
     }

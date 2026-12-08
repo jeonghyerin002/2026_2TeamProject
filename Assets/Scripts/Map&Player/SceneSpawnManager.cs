@@ -94,7 +94,7 @@ public class SceneSpawnManager : MonoBehaviour
         int victoryDialogueId = BattleSession.VictoryDialogueId;
         int defeatDialogueId = BattleSession.DefeatDialogueId;
         // 대사 미설정 승리와 패배를 구분하고 복귀 NPC 식별자 보관
-        bool hasVictory = BattleSession.HasVictory;
+        bool hasVictory = BattleSession.HasVictory && !BattleSession.IsWild;
         string npcId = BattleSession.NpcId;
         nextSpawnID = null;
         BattleSession.Clear();

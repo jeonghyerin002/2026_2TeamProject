@@ -26,11 +26,11 @@ MonoBehaviour:
   rewardexp: 300
   weapon: {fileID: 11400000, guid: 1cfbe86b7910dff4d8c14cf056658ee7, type: 2}
   aether: {fileID: 11400000, guid: 19416ecd129a027479bcc23a4c9678c1, type: 2}
-  battleSprite: {fileID: 0}
+  battleSprite: {fileID: -3994744024693093290, guid: 5ceadaa6796877844aefd5f99107d67c, type: 3}
   battleSpriteScale: {x: 1, y: 1}
   battleSpriteOffset: {x: 0, y: 0}
   battleLaunch: {x: 0.5, y: 0.5}
   battleHit: {x: 0.5, y: 0.5}
   battleIntroClip: {fileID: 0}
-  battlePortrait: {fileID: 0}
+  battlePortrait: {fileID: -3994744024693093290, guid: 5ceadaa6796877844aefd5f99107d67c, type: 3}
   battlePortraitHeadHeight: 0
