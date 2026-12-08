@@ -4,6 +4,9 @@ using UnityEngine.UI;
 /// <summary>전투 이미지의 표시 영역과 스킬 접촉점을 공통 좌표로 변환한다.</summary>
 public static class BattleSkillGeometry
 {
+    // UI 평면에서 반대 공격 방향으로 전환할 회전량
+    private const float HalfTurnDegrees = 180f;
+
     // 원본 비율 유지로 생긴 여백을 제외한 실제 표시 영역의 상대 좌표를 월드 위치로 변환한다.
     public static Vector3 GetPoint(RectTransform rect, Vector2 point)
     {
@@ -88,6 +91,10 @@ public static class BattleSkillGeometry
                 }
         }
 
+        // 선택한 NPC 지면 연출의 초반 자세만 반대 공격 방향으로 전환
+        bool reverseInitialPose = !player && effect.ReverseInitialPoseForEnemy &&
+            effect.DirectionRotationEndTime > 0f && clipTime < effect.DirectionRotationEndTime;
+
         // 선택한 스킬만 Target 기준 UI 좌표에서 출발하고 기존 스킬은 공격자 발사점 유지
         Vector3 travelStart = launch;
         if (effect.Moves && effect.TargetApproachOffset != Vector2.zero)
@@ -105,7 +112,14 @@ public static class BattleSkillGeometry
         Vector3 travelEnd = hit;
         if (effect.Moves)
         {
-            travelEnd += instance.parent.TransformVector(effect.TravelEndOffset);
+            // NPC 접근 균열만 발밑 HUD 위로 도착점 보정
+            Vector2 endOffset = effect.TravelEndOffset;
+            if (!player)
+            {
+                endOffset += effect.EnemyTravelEndOffset;
+            }
+
+            travelEnd += instance.parent.TransformVector(endOffset);
         }
 
         // 실제 이동 시작점과 도착점 사이의 방향을 이미지 회전에 전달
@@ -143,7 +157,14 @@ public static class BattleSkillGeometry
                 initialRotation.z = effect.InitialRotationZ.Evaluate(clipTime);
             }
 
-            instance.localRotation = Quaternion.Euler(initialRotation) * effect.prefab.localRotation;
+            // 접근 균열만 UI 평면에서 반 바퀴 회전하고 분출 구간의 정자세 유지
+            Quaternion initialPose = Quaternion.Euler(initialRotation) * effect.prefab.localRotation;
+            if (reverseInitialPose)
+            {
+                initialPose = Quaternion.AngleAxis(HalfTurnDegrees, Vector3.forward) * initialPose;
+            }
+
+            instance.localRotation = initialPose;
         }
 
         Vector3 position;

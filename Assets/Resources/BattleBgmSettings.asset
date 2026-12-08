@@ -16,3 +16,8 @@ MonoBehaviour:
   volume: 0.7
   npcId: Ryuga
   npcClip: {fileID: 8300000, guid: 6da51af557db4ad98c1a85800370f30e, type: 3}
+  additionalNpcTracks:
+  - npcId: Gaju
+    clip: {fileID: 8300000, guid: f3f4b314855e4446a87dbd809589356e, type: 3}
+  - npcId: Artrion
+    clip: {fileID: 8300000, guid: 08fa9cfdaa3949a9a261becfb96f2b6b, type: 3}

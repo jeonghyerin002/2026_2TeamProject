@@ -62,6 +62,11 @@ public sealed class SkillPresentationData : ScriptableObject
 
         public Vector2 TravelEndOffset => travelEndOffset;
 
+        // NPC 접근 연출의 도착점과 발밑 HUD 사이의 추가 여백
+        [SerializeField] private Vector2 enemyTravelEndOffset;
+
+        public Vector2 EnemyTravelEndOffset => enemyTravelEndOffset;
+
         // 도착 전 구간별 속도와 애니메이션 진행률의 공통 보정
         [SerializeField] private AnimationCurve approachProgress;
 
@@ -80,6 +85,11 @@ public sealed class SkillPresentationData : ScriptableObject
 
         public Vector3 InitialRotationEuler => initialRotationEuler; // 영벡터이면 기존 방향 회전 사용
         public AnimationCurve InitialRotationZ => initialRotationZ;
+
+        // NPC 공격 방향에 맞춘 초반 지면 자세의 평면 회전
+        [SerializeField] private bool reverseInitialPoseForEnemy;
+
+        public bool ReverseInitialPoseForEnemy => reverseInitialPoseForEnemy;
 
         // UI 평면에서 적용할 클립 시각별 가로 및 세로 위치 보정
         [SerializeField] private AnimationCurve frameOffsetX;

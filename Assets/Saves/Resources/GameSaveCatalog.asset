@@ -62,6 +62,7 @@ MonoBehaviour:
   - Level_Design
   - PlayerHome
   npcIds:
+  - Artrion
   - Chat_NPC_1
   - Chat_NPC_10
   - Chat_NPC_2
