@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6900243996cf48bdace7d5f0e019c0bf, type: 3}
   m_Name: 50021_Bite_Fire
   m_EditorClassIdentifier: Assembly-CSharp::SkillPresentationData
-  duration: 0.33333334
+  duration: 0.375
   impactTime: 0.125
   moveDistance: 0
   movement:
@@ -57,6 +57,9 @@ MonoBehaviour:
     sizeScale: 1
     rotateToDirection: 0
     mirrorForEnemy: 0
+    useActorAnchor: 0
+    actorAnchor: {x: 0.5, y: 0}
+    enemySizeScale: 1
     targetApproachOffset: {x: 0, y: 0}
     travelStartOffset: {x: 0, y: 0}
     travelEndOffset: {x: 0, y: 0}
@@ -87,8 +90,10 @@ MonoBehaviour:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
+    mirrorFrameOffsetForEnemy: 0
+    heldAnimationTime: -1
   sounds:
   - clip: {fileID: 8300000, guid: 930bbe8925484a4682115188d16b0b50, type: 3}
     time: 0
-    volume: 0.3
+    volume: 0.6
     onlyOnDamage: 0

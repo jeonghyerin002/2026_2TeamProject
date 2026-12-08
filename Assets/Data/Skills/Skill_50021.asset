@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4824db1e751bd8d4b919bc99b40f4dfc, type: 3}
   m_Name: Skill_50021
   m_EditorClassIdentifier: Assembly-CSharp::SkillData
-  presentation: {fileID: 11400000, guid: b0bc16b02766a704cac9389f6665c0d6, type: 2}
+  presentation: {fileID: 11400000, guid: a15e9437c7934add9e2406d34e2c7291, type: 2}
   skillid: 50021
   skillname: "\uBD88\uAF43\uC5C4\uB2C8"
   type: 1

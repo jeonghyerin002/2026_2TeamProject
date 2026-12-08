@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WeaponData
   itemid: 20006
   weaponname: "\uC88B\uC740 \uAD8C\uAC11"
-  icon: {fileID: 0}
+  icon: {fileID: -2486521743634864436, guid: 0d9b4dd1c254988469027d2e0155a017, type: 3}
   description: 
   healthmultiplier: 1
   attackmultiplier: 1.05
