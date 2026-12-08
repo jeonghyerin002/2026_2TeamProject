@@ -35094,12 +35094,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 75801e4ef3d949e09f339936b31df345, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneBgm
   mode: 0
   clip: {fileID: 8300000, guid: 422752d0497241fc845b28ec086d6e50, type: 3}
   volume: 0.7
   fadeDuration: 0.4
+  battleSettings: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

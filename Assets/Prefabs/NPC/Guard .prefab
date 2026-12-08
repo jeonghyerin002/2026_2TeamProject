@@ -108,7 +108,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.1, y: 7.11, z: 0}
-  m_LocalScale: {x: 3, y: 3, z: 1}
+  m_LocalScale: {x: 2.7, y: 3, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2708179829509817528}
@@ -163,7 +163,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 8466672319293531365, guid: 38ded3ab753a96049a80ebd582f9e644, type: 3}
+  m_Sprite: {fileID: 3652734195086271041, guid: b459d26444d90744aaa7b719cf66bddd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -211,7 +211,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.26, y: 0.37}
+    oldSize: {x: 0.3, y: 0.33}
     newSize: {x: 1, y: 2}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -241,6 +241,7 @@ MonoBehaviour:
   dialogueOnlyId: 20
   beforeBattleDialogueId: 1
   afterVictoryDialogueId: 0
+  afterVictoryRepeatDialogueId: 0
   afterDefeatDialogueId: 0
   beforeRewardDialogueId: 0
   afterRewardDialogueId: 0

@@ -19,6 +19,7 @@ public sealed class BattleSkillPreview : EditorWindow
     private RectTransform root;                        // 전투 씬과 동일한 크기의 UI 영역
     private RectTransform playerImage;                 // 미리보기 플레이어 표시 영역
     private RectTransform enemyImage;                  // 미리보기 상대 표시 영역
+    private Vector2 enemyImageBasePosition; // 캐릭터별 오프셋 적용 전 미리보기 기준 위치
     private RectTransform launchMarker;                // 발사 지점을 나타내는 파란 점
     private RectTransform hitMarker;                   // 피격 지점을 나타내는 빨간 점
     private readonly List<RectTransform> effects = new(); // 미리보기 전용 이펙트 인스턴스
@@ -377,6 +378,7 @@ public sealed class BattleSkillPreview : EditorWindow
             preview.AddSingleGO(root.gameObject);
             playerImage = AddImage("Player", new Vector2(73f, -266f), new Vector2(234f, 261f));
             enemyImage = AddImage("NPC", new Vector2(714f, -127f), new Vector2(200f, 225f));
+            enemyImageBasePosition = enemyImage.anchoredPosition;
             enemyImage.GetComponent<Image>().preserveAspect = true;
             launchMarker = AddImage("Launch", Vector2.zero, new Vector2(8f, 8f));
             hitMarker = AddImage("Hit", Vector2.zero, new Vector2(8f, 8f));
@@ -422,6 +424,11 @@ public sealed class BattleSkillPreview : EditorWindow
         BuildPreview();
         playerImage.GetComponent<Image>().sprite = playerSprite;
         enemyImage.GetComponent<Image>().sprite = enemyData.BattleSprite;
+        // 전투 씬과 같은 캐릭터별 배율 반영 및 반복 미리보기의 배율 누적 방지
+        Vector2 spriteScale = enemyData.BattleSpriteScale;
+        enemyImage.localScale = new Vector3(spriteScale.x, spriteScale.y, 1f);
+        // 반복 미리보기 및 캐릭터 교체 시 기준 위치에서 오프셋 재적용
+        enemyImage.anchoredPosition = enemyImageBasePosition + enemyData.BattleSpriteOffset;
         RectTransform source = playerAttacks ? playerImage : enemyImage;
         RectTransform target = playerAttacks ? enemyImage : playerImage;
         Vector3 launch = BattleSkillGeometry.GetPoint(source, (playerAttacks ? playerData : enemyData).BattleLaunch);

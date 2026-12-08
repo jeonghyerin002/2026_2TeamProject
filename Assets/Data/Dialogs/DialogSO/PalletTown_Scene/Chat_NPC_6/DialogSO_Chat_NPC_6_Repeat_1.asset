@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac83b93b914cfdf47a7e63fc5de6772a, type: 3}
+  m_Name: DialogSO_Chat_NPC_6_Repeat_1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogSO
+  id: 201
+  characterName: ""
+  text: "신사까지 갔다가 집으로 돌아오는 것까지가 모험이야!"
+  nextId: 202
+  portrait: {fileID: 0}
+  choices: []

@@ -114,9 +114,15 @@ public sealed class BattleSceneController : MonoBehaviour
             return false;
         }
 
-        // 표시 영역의 크기는 유지하고 NPC별 이미지의 원래 비율을 보존한다.
+        // 원본 비율을 보존한 이미지에 캐릭터별 가로 및 세로 배율 적용
         enemyImage.sprite = enemy.BattleSprite;
         enemyImage.preserveAspect = true;
+        Vector2 spriteScale = enemy.BattleSpriteScale;
+        Vector3 baseScale = enemyImage.rectTransform.localScale;
+        enemyImage.rectTransform.localScale = new Vector3(baseScale.x * spriteScale.x, baseScale.y * spriteScale.y, baseScale.z);
+
+        // 씬의 기본 UI 위치에 캐릭터별 오프셋 적용
+        enemyImage.rectTransform.anchoredPosition += enemy.BattleSpriteOffset;
 
         // 현재 NPC의 선택적 입장 클립과 공용 UI 이미지 연결
         battleFlow.SetEnemyIntro(enemyImage, enemy.BattleIntroClip);

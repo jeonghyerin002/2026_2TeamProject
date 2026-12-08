@@ -54,6 +54,12 @@ MonoBehaviour:
   - Level_Design
   - PlayerHome
   npcIds:
+  - Chat_NPC_1
+  - Chat_NPC_2
+  - Chat_NPC_3
+  - Chat_NPC_4
+  - Chat_NPC_5
+  - Chat_NPC_6
   - Gaju
   - Jiisu
   - Jinho

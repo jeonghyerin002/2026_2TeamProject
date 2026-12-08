@@ -39,6 +39,9 @@ public class NPCInteraction : MonoBehaviour, IWorldInteractable
     [SerializeField, Min(0)]
     [Tooltip("대화만 모드의 대화 ID입니다. 0이면 기존 시작 대화 ID를 사용합니다.")]
     private int dialogueOnlyId;
+    // 첫 대화 정상 완료 후 사용할 선택적 재대화 ID
+    [Tooltip("대화만 모드의 재대화 ID, 0이면 시작 대화 반복")]
+    [SerializeField, Min(0)] private int dialogueOnlyRepeatId;
     [FormerlySerializedAs("startingDialogueId")]
     [InspectorName("시작 대화 ID")]
     [SerializeField] private int beforeBattleDialogueId = 1;
@@ -70,6 +73,8 @@ public class NPCInteraction : MonoBehaviour, IWorldInteractable
     private bool battlePending;
     // 이번 대화를 정상 완료한 뒤 아이템 지급을 시도할지 나타내는 상태
     private bool rewardPending;
+    // 현재 NPC 인스턴스의 대화 완료 기록
+    private bool hasCompletedDialogueOnly;
     // 대화 도중 Inspector 설정이 바뀌어도 시작 시 선택한 동작으로 완료
     private InteractionType pendingInteractionType;
 
@@ -169,7 +174,10 @@ public class NPCInteraction : MonoBehaviour, IWorldInteractable
 
         if (pendingInteractionType == InteractionType.DialogueOnly)
         {
-            dialogId = dialogueOnlyId > 0 ? dialogueOnlyId : beforeBattleDialogueId;
+            // 정상 완료 이후에만 재대화 선택
+            dialogId = hasCompletedDialogueOnly && dialogueOnlyRepeatId > 0
+                ? dialogueOnlyRepeatId
+                : (dialogueOnlyId > 0 ? dialogueOnlyId : beforeBattleDialogueId);
         }
         else if (pendingInteractionType == InteractionType.GiveItem)
         {
@@ -229,6 +237,12 @@ public class NPCInteraction : MonoBehaviour, IWorldInteractable
         {
             TransitionToBattle();
             return;
+        }
+
+        // 취소되지 않은 일반 대화의 완료 기록
+        if (pendingInteractionType == InteractionType.DialogueOnly)
+        {
+            hasCompletedDialogueOnly = true;
         }
 
         // 인벤토리 변경 알림의 재진입 전에 이전 상호작용 상태 해제

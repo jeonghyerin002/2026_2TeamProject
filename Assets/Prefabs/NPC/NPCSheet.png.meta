@@ -12,35 +12,38 @@ TextureImporter:
       213: -9109828335083029096
     second: NPCSheet_2
   - first:
-      213: -5192034190799771585
+      213: 3652734195086271041
     second: NPCSheet_3
   - first:
-      213: 7906121305908148406
+      213: -5192034190799771585
     second: NPCSheet_4
   - first:
-      213: -3126416879641823018
+      213: 7906121305908148406
     second: NPCSheet_5
   - first:
-      213: -7019368824089715119
+      213: -3126416879641823018
     second: NPCSheet_6
   - first:
-      213: -8293084972092376250
+      213: -7019368824089715119
     second: NPCSheet_7
   - first:
-      213: 1302215562497369014
+      213: -8293084972092376250
     second: NPCSheet_8
   - first:
-      213: 1273118009775414008
+      213: 1302215562497369014
     second: NPCSheet_9
   - first:
-      213: -7251596539740746075
+      213: 1273118009775414008
     second: NPCSheet_10
   - first:
-      213: -6013428952433800226
+      213: -7251596539740746075
     second: NPCSheet_11
   - first:
-      213: 1286545999523664485
+      213: -6013428952433800226
     second: NPCSheet_12
+  - first:
+      213: 1286545999523664485
+    second: NPCSheet_13
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -73,7 +76,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -108,7 +111,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 256
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -121,6 +124,19 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -184,9 +200,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 33
-        y: 79
+        y: 112
         width: 30
-        height: 64
+        height: 31
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -203,6 +219,28 @@ TextureImporter:
       weights: []
     - serializedVersion: 2
       name: NPCSheet_3
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 79
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1af76a7cc54581b619c17cdf767073
+      internalID: 3652734195086271041
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPCSheet_4
       rect:
         serializedVersion: 2
         x: 34
@@ -224,7 +262,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCSheet_4
+      name: NPCSheet_5
       rect:
         serializedVersion: 2
         x: 63
@@ -246,7 +284,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCSheet_5
+      name: NPCSheet_6
       rect:
         serializedVersion: 2
         x: 65
@@ -268,7 +306,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCSheet_6
+      name: NPCSheet_7
       rect:
         serializedVersion: 2
         x: 97
@@ -290,7 +328,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCSheet_7
+      name: NPCSheet_8
       rect:
         serializedVersion: 2
         x: 0
@@ -312,7 +350,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCSheet_8
+      name: NPCSheet_9
       rect:
         serializedVersion: 2
         x: 1
@@ -334,7 +372,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCSheet_9
+      name: NPCSheet_10
       rect:
         serializedVersion: 2
         x: 32
@@ -356,7 +394,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCSheet_10
+      name: NPCSheet_11
       rect:
         serializedVersion: 2
         x: 65
@@ -378,7 +416,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCSheet_11
+      name: NPCSheet_12
       rect:
         serializedVersion: 2
         x: 95
@@ -400,7 +438,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPCSheet_12
+      name: NPCSheet_13
       rect:
         serializedVersion: 2
         x: 5
@@ -437,17 +475,18 @@ TextureImporter:
     nameFileIdTable:
       NPCSheet_0: -4670689541596193228
       NPCSheet_1: 6944188643048280622
-      NPCSheet_10: -7251596539740746075
-      NPCSheet_11: -6013428952433800226
-      NPCSheet_12: 1286545999523664485
+      NPCSheet_11: -7251596539740746075
+      NPCSheet_12: -6013428952433800226
+      NPCSheet_13: 1286545999523664485
       NPCSheet_2: -9109828335083029096
-      NPCSheet_3: -5192034190799771585
-      NPCSheet_4: 7906121305908148406
-      NPCSheet_5: -3126416879641823018
-      NPCSheet_6: -7019368824089715119
-      NPCSheet_7: -8293084972092376250
-      NPCSheet_8: 1302215562497369014
-      NPCSheet_9: 1273118009775414008
+      NPCSheet_3: 3652734195086271041
+      NPCSheet_4: -5192034190799771585
+      NPCSheet_5: 7906121305908148406
+      NPCSheet_6: -3126416879641823018
+      NPCSheet_7: -7019368824089715119
+      NPCSheet_8: -8293084972092376250
+      NPCSheet_9: 1302215562497369014
+      NPCSheet_10: 1273118009775414008
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

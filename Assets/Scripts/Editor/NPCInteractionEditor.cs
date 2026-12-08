@@ -66,6 +66,7 @@ public sealed class NPCInteractionEditor : Editor
             case "equipmentUI":
                 return !hasMixedTypes && type == NPCInteraction.InteractionType.Battle;
             case "dialogueOnlyId":
+            case "dialogueOnlyRepeatId":
                 return !hasMixedTypes && type == NPCInteraction.InteractionType.DialogueOnly;
             case "rewardItemId":
             case "additionalRewardItemIds":
