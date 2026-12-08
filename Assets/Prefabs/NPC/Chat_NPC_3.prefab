@@ -158,7 +158,8 @@ MonoBehaviour:
   rewardItemId: 0
   additionalRewardItemIds: 
   dialogManager: {fileID: 0}
-  dialogueOnlyId: 0
+  dialogueOnlyId: 203
+  dialogueOnlyRepeatId: 211
   beforeBattleDialogueId: 90
   afterVictoryDialogueId: 91
   afterVictoryRepeatDialogueId: 92
