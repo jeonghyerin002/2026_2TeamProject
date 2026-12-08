@@ -14892,27 +14892,6 @@ MonoBehaviour:
     npcFrontOffset: {x: 0, y: -1}
     useScenePath: 0
     pathPoints: []
-  - type: 1
-    target: {fileID: 0}
-    text: "\uC0B6\uC740 \uC120\uD0DD\uC758 \uC5F0\uC18D\uC774\uB2C8 \uC2E0\uC911\uD558\uAC8C
-      \uACB0\uC815\uD574"
-    axis: 0
-    coordinate: 0
-    speed: 0
-    npcId: 
-    npcFrontOffset: {x: 0, y: -1}
-    useScenePath: 0
-    pathPoints: []
-  - type: 1
-    target: {fileID: 0}
-    text: "\uB54C\uAC00 \uC628\uB2E4\uBA74 \uB2E4\uB978 \uC815\uBCF4\uB3C4 \uC54C\uB824\uC8FC\uB9C8"
-    axis: 0
-    coordinate: 0
-    speed: 0
-    npcId: 
-    npcFrontOffset: {x: 0, y: -1}
-    useScenePath: 0
-    pathPoints: []
 --- !u!4 &1574603985
 Transform:
   m_ObjectHideFlags: 0

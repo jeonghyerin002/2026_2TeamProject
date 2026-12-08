@@ -92,5 +92,7 @@ MonoBehaviour:
   - cutscene:GlobalObjectId_V1-2-d0e40e3f8cdcb17428a5260dfd7d807c-1981353916-0
   - cutscene:GlobalObjectId_V1-2-d632566e33d8f2e42a3678e3873d8267-1559438457-0
   - cutscene:GlobalObjectId_V1-2-d632566e33d8f2e42a3678e3873d8267-1574603984-0
+  - cutscene:GlobalObjectId_V1-2-f86a700069a4d254a81a0fd60c4cb5ab-423847390-0
+  - cutscene:GlobalObjectId_V1-2-f86a700069a4d254a81a0fd60c4cb5ab-717731846-0
   actorDefinitions: []
   playerPrefab: {fileID: 1311927284388355133, guid: 48c6521a53aa920488cdad3e25dd7fad, type: 3}
