@@ -38,6 +38,37 @@ public sealed class BattleSceneController : MonoBehaviour
     private Coroutine returnRoutine;
     private bool resultHandled;
 
+    // 야생 전투의 도망 중복 입력 차단 및 UI 상태 조회
+    public bool IsEscaping { get; private set; }
+
+
+    // 야생 전투의 현재 상태 보관 후 전투 직전 맵으로 복귀
+    public bool TryEscape()
+    {
+        // NPC 전투와 행동 연출 중 입력 및 중복 복귀 제외
+        if (!BattleSession.IsActive || !BattleSession.IsWild || resultHandled ||
+            playerData == null || battleSystem == null || battleFlow == null ||
+            battleFlow.IsBusy || battleSystem.Phase != TurnPhase.WaitingPlayer ||
+            battleSystem.PlayerState == null || battleSystem.PlayerState.IsDead ||
+            SceneFadeIn.IsTransitioning)
+        {
+            return false;
+        }
+
+        // 복귀 요청 실패 시 기존 전투 상태 유지
+        if (!SceneFadeIn.LoadScene(BattleSession.ReturnScene))
+        {
+            return false;
+        }
+
+        // 승패 기록과 회복 예약 없이 현재 HP 및 PP를 기존 데이터 소유자에 전달
+        IsEscaping = true;
+        resultHandled = true;
+        battleSystem.StopBattle();
+        playerData.ApplyBattleResult(battleSystem.PlayerState);
+        return true;
+    }
+
     // Battle Scene 진입 시 현재 NPC 전투 데이터를 연결한다
     private void Awake()
     {

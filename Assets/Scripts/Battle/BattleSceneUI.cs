@@ -53,11 +53,17 @@ public sealed class BattleSceneUI : MonoBehaviour
     private int selected;
     private int aetherPage;
 
+    // 기존 씬 복귀 담당 참조
+    private BattleSceneController sceneController;
+
     private bool CanChoose => battle.PlayerState != null && battle.EnemyState != null &&
         battle.Phase == TurnPhase.WaitingPlayer && !flow.IsBusy;
 
     private void Awake()
     {
+        // Inspector 연결 변경 없이 기존 전투 복귀 담당 조회
+        sceneController = FindFirstObjectByType<BattleSceneController>();
+
         if (playerUI == null || playerHud == null || enemyHud == null || commandPanel == null || dialogue == null)
         {
             Debug.LogError("BattleSceneUI: PlayerUI, 양측 HUD, Command Panel과 Dialogue를 연결하세요.", this);
@@ -552,7 +558,7 @@ public sealed class BattleSceneUI : MonoBehaviour
 
         if (!CanChoose)
         {
-            detail.text = "전투 진행 중…";
+            detail.text = sceneController != null && sceneController.IsEscaping ? "원래 위치로 돌아갑니다" : "전투 진행 중…";
             return;
         }
 
@@ -564,10 +570,12 @@ public sealed class BattleSceneUI : MonoBehaviour
                 SetChoice(0, "싸운다", true);
                 SetChoice(1, "에테르", true);
                 SetChoice(2, "빌드 정보", true);
-                SetChoice(3, "도망", false);
+                SetChoice(3, "도망", BattleSession.IsActive && BattleSession.IsWild && sceneController != null);
 
                 message.text = $"{player.Character.Charactername}, 무엇을 할까?";
-                detail.text = "A / D 선택    F 결정    E 뒤로\n이 전투에서는 도망칠 수 없습니다";
+                detail.text = BattleSession.IsActive && BattleSession.IsWild ?
+                    "A / D 선택    F 결정    E 뒤로\n도망치면 현재 HP를 유지한 채 원래 위치로 돌아갑니다" :
+                    "A / D 선택    F 결정    E 뒤로\n이 전투에서는 도망칠 수 없습니다";
                 break;
 
             case Menu.Skills:
@@ -744,6 +752,17 @@ public sealed class BattleSceneUI : MonoBehaviour
         switch (menu)
         {
             case Menu.Root:
+                // 야생 전투 도망은 공격과 승패 처리 없이 기존 복귀 담당에 전달
+                if (index == 3)
+                {
+                    if (sceneController != null && sceneController.TryEscape())
+                    {
+                        Refresh();
+                    }
+
+                    return;
+                }
+
                 menu = index == 0 ? Menu.Skills :
                     index == 1 ? Menu.Aethers :
                     Menu.Info;
